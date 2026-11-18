@@ -1,0 +1,11 @@
+Dataset/*
+.venv
+
+embeddings/*
+patch_embeddings/*
+pooled_embeddings/*
+
+Testing/*
+
+anomaly_detection/*
+archive/*
