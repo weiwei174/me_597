@@ -1,0 +1,4248 @@
+{
+  "categories": [
+    "bottle",
+    "cable",
+    "capsule",
+    "carpet",
+    "grid",
+    "hazelnut",
+    "leather",
+    "metal_nut",
+    "pill",
+    "screw",
+    "tile",
+    "toothbrush",
+    "transistor",
+    "wood",
+    "zipper"
+  ],
+  "resolutions_px": [
+    224,
+    320,
+    448
+  ],
+  "sweep_source": "results/hyperparameter_sweep.json",
+  "image_scores_csv": "results/resolution_image_scores_224_320_448px.csv",
+  "embedding_cache_root": "patch_embeddings/dinov3_v1",
+  "calibration_fpr_target": 0.05,
+  "normal_split_seed": 42,
+  "bank_seed": 42,
+  "development_split_seed": 42,
+  "resolutions": {
+    "224": {
+      "grid": [
+        14,
+        14
+      ],
+      "baseline_report": "results/mainpipeline.json",
+      "protocols": {
+        "default_full_benchmark": {
+          "summary": [
+            {
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "macro": {
+                "recall": 0.8809198959280544,
+                "fpr": 0.1290515568416228,
+                "precision": 0.9475561137715208,
+                "f1": 0.9020748745034869,
+                "balanced_accuracy": 0.8759341695432158,
+                "accuracy": 0.8867510328743387,
+                "auroc": 0.9552456550994443,
+                "ap": 0.9761013145225951,
+                "test_ms_per_image": 3.410169745249129
+              },
+              "pooled_counts": {
+                "tp": 1088,
+                "fp": 51,
+                "fn": 170,
+                "tn": 416
+              }
+            },
+            {
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "macro": {
+                "recall": 0.7116710687280567,
+                "fpr": 0.10169444587639934,
+                "precision": 0.9208582661731317,
+                "f1": 0.7569277134285858,
+                "balanced_accuracy": 0.8049883114258286,
+                "accuracy": 0.7783613019790541,
+                "auroc": 0.8887877123346939,
+                "ap": 0.9405642926784832,
+                "test_ms_per_image": 0.2452383123198323
+              },
+              "pooled_counts": {
+                "tp": 856,
+                "fp": 36,
+                "fn": 402,
+                "tn": 431
+              }
+            }
+          ],
+          "per_category": [
+            {
+              "category": "bottle",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.06575395166873932,
+              "tp": 63,
+              "fp": 0,
+              "fn": 0,
+              "tn": 20,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 1.0,
+              "balanced_accuracy": 1.0,
+              "accuracy": 1.0,
+              "auroc": 1.0,
+              "ap": 0.9999999999999998,
+              "test_ms_per_image": 3.892802409636825
+            },
+            {
+              "category": "bottle",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 4.566997528076172,
+              "tp": 62,
+              "fp": 0,
+              "fn": 1,
+              "tn": 20,
+              "recall": 0.9841269841269841,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 0.992,
+              "balanced_accuracy": 0.9920634920634921,
+              "accuracy": 0.9879518072289156,
+              "auroc": 1.0,
+              "ap": 0.9999999999999998,
+              "test_ms_per_image": 0.2425277108455067
+            },
+            {
+              "category": "cable",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.17221225798130035,
+              "tp": 88,
+              "fp": 6,
+              "fn": 4,
+              "tn": 52,
+              "recall": 0.9565217391304348,
+              "fpr": 0.10344827586206896,
+              "precision": 0.9361702127659575,
+              "f1": 0.946236559139785,
+              "balanced_accuracy": 0.9265367316341829,
+              "accuracy": 0.9333333333333333,
+              "auroc": 0.9812593703148426,
+              "ap": 0.9898626502125891,
+              "test_ms_per_image": 3.4521993333328282
+            },
+            {
+              "category": "cable",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 4.810804843902588,
+              "tp": 23,
+              "fp": 1,
+              "fn": 69,
+              "tn": 57,
+              "recall": 0.25,
+              "fpr": 0.017241379310344827,
+              "precision": 0.9583333333333334,
+              "f1": 0.39655172413793105,
+              "balanced_accuracy": 0.6163793103448276,
+              "accuracy": 0.5333333333333333,
+              "auroc": 0.757496251874063,
+              "ap": 0.8343400867591548,
+              "test_ms_per_image": 0.2987013333343687
+            },
+            {
+              "category": "capsule",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.09575281292200089,
+              "tp": 81,
+              "fp": 1,
+              "fn": 28,
+              "tn": 22,
+              "recall": 0.7431192660550459,
+              "fpr": 0.043478260869565216,
+              "precision": 0.9878048780487805,
+              "f1": 0.8481675392670157,
+              "balanced_accuracy": 0.8498205025927403,
+              "accuracy": 0.7803030303030303,
+              "auroc": 0.9222177901874752,
+              "ap": 0.9842837716229543,
+              "test_ms_per_image": 4.334029545454789
+            },
+            {
+              "category": "capsule",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 6.028713703155518,
+              "tp": 50,
+              "fp": 2,
+              "fn": 59,
+              "tn": 21,
+              "recall": 0.45871559633027525,
+              "fpr": 0.08695652173913043,
+              "precision": 0.9615384615384616,
+              "f1": 0.6211180124223602,
+              "balanced_accuracy": 0.6858795372955724,
+              "accuracy": 0.5378787878787878,
+              "auroc": 0.838851216593538,
+              "ap": 0.9595323153070974,
+              "test_ms_per_image": 0.3567598484868072
+            },
+            {
+              "category": "carpet",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.09439263492822647,
+              "tp": 89,
+              "fp": 2,
+              "fn": 0,
+              "tn": 26,
+              "recall": 1.0,
+              "fpr": 0.07142857142857142,
+              "precision": 0.978021978021978,
+              "f1": 0.9888888888888889,
+              "balanced_accuracy": 0.9642857142857143,
+              "accuracy": 0.9829059829059829,
+              "auroc": 1.0,
+              "ap": 1.0,
+              "test_ms_per_image": 3.6345504273514155
+            },
+            {
+              "category": "carpet",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 3.300342559814453,
+              "tp": 86,
+              "fp": 0,
+              "fn": 3,
+              "tn": 28,
+              "recall": 0.9662921348314607,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 0.9828571428571429,
+              "balanced_accuracy": 0.9831460674157304,
+              "accuracy": 0.9743589743589743,
+              "auroc": 1.0,
+              "ap": 1.0,
+              "test_ms_per_image": 0.22994102563931154
+            },
+            {
+              "category": "grid",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.10208383947610855,
+              "tp": 57,
+              "fp": 9,
+              "fn": 0,
+              "tn": 12,
+              "recall": 1.0,
+              "fpr": 0.42857142857142855,
+              "precision": 0.8636363636363636,
+              "f1": 0.926829268292683,
+              "balanced_accuracy": 0.7857142857142857,
+              "accuracy": 0.8846153846153846,
+              "auroc": 0.9933166248955723,
+              "ap": 0.9978407557354929,
+              "test_ms_per_image": 3.0191346153841527
+            },
+            {
+              "category": "grid",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 2.248063802719116,
+              "tp": 55,
+              "fp": 3,
+              "fn": 2,
+              "tn": 18,
+              "recall": 0.9649122807017544,
+              "fpr": 0.14285714285714285,
+              "precision": 0.9482758620689655,
+              "f1": 0.9565217391304348,
+              "balanced_accuracy": 0.9110275689223057,
+              "accuracy": 0.9358974358974359,
+              "auroc": 0.9632414369256475,
+              "ap": 0.9867503093771286,
+              "test_ms_per_image": 0.20274743589582683
+            },
+            {
+              "category": "hazelnut",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.2424495965242386,
+              "tp": 65,
+              "fp": 1,
+              "fn": 5,
+              "tn": 39,
+              "recall": 0.9285714285714286,
+              "fpr": 0.025,
+              "precision": 0.9848484848484849,
+              "f1": 0.9558823529411765,
+              "balanced_accuracy": 0.9517857142857143,
+              "accuracy": 0.9454545454545454,
+              "auroc": 0.9928571428571429,
+              "ap": 0.9961666386026407,
+              "test_ms_per_image": 3.3467172727258996
+            },
+            {
+              "category": "hazelnut",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 5.532087326049805,
+              "tp": 2,
+              "fp": 2,
+              "fn": 68,
+              "tn": 38,
+              "recall": 0.02857142857142857,
+              "fpr": 0.05,
+              "precision": 0.5,
+              "f1": 0.05405405405405406,
+              "balanced_accuracy": 0.4892857142857142,
+              "accuracy": 0.36363636363636365,
+              "auroc": 0.7242857142857143,
+              "ap": 0.7735154030241144,
+              "test_ms_per_image": 0.23213181818226242
+            },
+            {
+              "category": "leather",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.07419458031654358,
+              "tp": 92,
+              "fp": 3,
+              "fn": 0,
+              "tn": 29,
+              "recall": 1.0,
+              "fpr": 0.09375,
+              "precision": 0.968421052631579,
+              "f1": 0.983957219251337,
+              "balanced_accuracy": 0.953125,
+              "accuracy": 0.9758064516129032,
+              "auroc": 1.0,
+              "ap": 1.0000000000000002,
+              "test_ms_per_image": 3.120891935483791
+            },
+            {
+              "category": "leather",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 3.4719600677490234,
+              "tp": 92,
+              "fp": 4,
+              "fn": 0,
+              "tn": 28,
+              "recall": 1.0,
+              "fpr": 0.125,
+              "precision": 0.9583333333333334,
+              "f1": 0.9787234042553191,
+              "balanced_accuracy": 0.9375,
+              "accuracy": 0.967741935483871,
+              "auroc": 1.0,
+              "ap": 1.0000000000000002,
+              "test_ms_per_image": 0.4501145161289206
+            },
+            {
+              "category": "metal_nut",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.10874023288488388,
+              "tp": 89,
+              "fp": 0,
+              "fn": 4,
+              "tn": 22,
+              "recall": 0.956989247311828,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 0.978021978021978,
+              "balanced_accuracy": 0.978494623655914,
+              "accuracy": 0.9652173913043478,
+              "auroc": 0.989247311827957,
+              "ap": 0.9976374106639228,
+              "test_ms_per_image": 3.7965226086983064
+            },
+            {
+              "category": "metal_nut",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 2.7593185901641846,
+              "tp": 80,
+              "fp": 0,
+              "fn": 13,
+              "tn": 22,
+              "recall": 0.8602150537634409,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 0.9248554913294798,
+              "balanced_accuracy": 0.9301075268817205,
+              "accuracy": 0.8869565217391304,
+              "auroc": 0.9613880742913001,
+              "ap": 0.9916233775068091,
+              "test_ms_per_image": 0.23326521739205497
+            },
+            {
+              "category": "pill",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.11765008419752121,
+              "tp": 117,
+              "fp": 5,
+              "fn": 24,
+              "tn": 21,
+              "recall": 0.8297872340425532,
+              "fpr": 0.19230769230769232,
+              "precision": 0.9590163934426229,
+              "f1": 0.8897338403041825,
+              "balanced_accuracy": 0.8187397708674304,
+              "accuracy": 0.8263473053892215,
+              "auroc": 0.9099836333878887,
+              "ap": 0.9786217182419412,
+              "test_ms_per_image": 3.083716167664338
+            },
+            {
+              "category": "pill",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 4.520728588104248,
+              "tp": 82,
+              "fp": 2,
+              "fn": 59,
+              "tn": 24,
+              "recall": 0.5815602836879432,
+              "fpr": 0.07692307692307693,
+              "precision": 0.9761904761904762,
+              "f1": 0.7288888888888889,
+              "balanced_accuracy": 0.7523186033824332,
+              "accuracy": 0.6347305389221557,
+              "auroc": 0.854609929078014,
+              "ap": 0.9605696221560862,
+              "test_ms_per_image": 0.21623173652895677
+            },
+            {
+              "category": "screw",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.1366855651140213,
+              "tp": 45,
+              "fp": 7,
+              "fn": 74,
+              "tn": 34,
+              "recall": 0.37815126050420167,
+              "fpr": 0.17073170731707318,
+              "precision": 0.8653846153846154,
+              "f1": 0.5263157894736842,
+              "balanced_accuracy": 0.6037097765935643,
+              "accuracy": 0.49375,
+              "auroc": 0.7224841155974586,
+              "ap": 0.8502753106384535,
+              "test_ms_per_image": 3.7215118749998055
+            },
+            {
+              "category": "screw",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 3.5374844074249268,
+              "tp": 16,
+              "fp": 4,
+              "fn": 103,
+              "tn": 37,
+              "recall": 0.13445378151260504,
+              "fpr": 0.0975609756097561,
+              "precision": 0.8,
+              "f1": 0.2302158273381295,
+              "balanced_accuracy": 0.5184464029514244,
+              "accuracy": 0.33125,
+              "auroc": 0.4707931953269112,
+              "ap": 0.7523340351471309,
+              "test_ms_per_image": 0.21082250000006297
+            },
+            {
+              "category": "tile",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.1214890256524086,
+              "tp": 83,
+              "fp": 1,
+              "fn": 1,
+              "tn": 32,
+              "recall": 0.9880952380952381,
+              "fpr": 0.030303030303030304,
+              "precision": 0.9880952380952381,
+              "f1": 0.9880952380952381,
+              "balanced_accuracy": 0.9788961038961039,
+              "accuracy": 0.9829059829059829,
+              "auroc": 0.9989177489177489,
+              "ap": 0.999589490968801,
+              "test_ms_per_image": 3.0844350427349467
+            },
+            {
+              "category": "tile",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 2.9005353450775146,
+              "tp": 83,
+              "fp": 1,
+              "fn": 1,
+              "tn": 32,
+              "recall": 0.9880952380952381,
+              "fpr": 0.030303030303030304,
+              "precision": 0.9880952380952381,
+              "f1": 0.9880952380952381,
+              "balanced_accuracy": 0.9788961038961039,
+              "accuracy": 0.9829059829059829,
+              "auroc": 0.9974747474747474,
+              "ap": 0.9990842490842489,
+              "test_ms_per_image": 0.2169290598283266
+            },
+            {
+              "category": "toothbrush",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.10142534971237183,
+              "tp": 30,
+              "fp": 3,
+              "fn": 0,
+              "tn": 9,
+              "recall": 1.0,
+              "fpr": 0.25,
+              "precision": 0.9090909090909091,
+              "f1": 0.9523809523809523,
+              "balanced_accuracy": 0.875,
+              "accuracy": 0.9285714285714286,
+              "auroc": 0.9805555555555555,
+              "ap": 0.9924792578574559,
+              "test_ms_per_image": 3.0254571428529395
+            },
+            {
+              "category": "toothbrush",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 2.9977500438690186,
+              "tp": 30,
+              "fp": 5,
+              "fn": 0,
+              "tn": 7,
+              "recall": 1.0,
+              "fpr": 0.4166666666666667,
+              "precision": 0.8571428571428571,
+              "f1": 0.9230769230769231,
+              "balanced_accuracy": 0.7916666666666666,
+              "accuracy": 0.8809523809523809,
+              "auroc": 0.8972222222222224,
+              "ap": 0.9558257025277588,
+              "test_ms_per_image": 0.22799523808966374
+            },
+            {
+              "category": "transistor",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.17136864364147186,
+              "tp": 21,
+              "fp": 2,
+              "fn": 19,
+              "tn": 58,
+              "recall": 0.525,
+              "fpr": 0.03333333333333333,
+              "precision": 0.9130434782608695,
+              "f1": 0.6666666666666666,
+              "balanced_accuracy": 0.7458333333333332,
+              "accuracy": 0.79,
+              "auroc": 0.8875,
+              "ap": 0.8693172890084069,
+              "test_ms_per_image": 3.209544999999707
+            },
+            {
+              "category": "transistor",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 6.259758472442627,
+              "tp": 20,
+              "fp": 0,
+              "fn": 20,
+              "tn": 60,
+              "recall": 0.5,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 0.6666666666666666,
+              "balanced_accuracy": 0.75,
+              "accuracy": 0.8,
+              "auroc": 0.9187500000000001,
+              "ap": 0.9108662085542538,
+              "test_ms_per_image": 0.18951099999867438
+            },
+            {
+              "category": "wood",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.16951590776443481,
+              "tp": 60,
+              "fp": 7,
+              "fn": 0,
+              "tn": 12,
+              "recall": 1.0,
+              "fpr": 0.3684210526315789,
+              "precision": 0.8955223880597015,
+              "f1": 0.9448818897637795,
+              "balanced_accuracy": 0.8157894736842105,
+              "accuracy": 0.9113924050632911,
+              "auroc": 0.9894736842105263,
+              "ap": 0.996871091871092,
+              "test_ms_per_image": 3.2397924050650246
+            },
+            {
+              "category": "wood",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 2.1436901092529297,
+              "tp": 59,
+              "fp": 5,
+              "fn": 1,
+              "tn": 14,
+              "recall": 0.9833333333333333,
+              "fpr": 0.2631578947368421,
+              "precision": 0.921875,
+              "f1": 0.9516129032258065,
+              "balanced_accuracy": 0.8600877192982457,
+              "accuracy": 0.9240506329113924,
+              "auroc": 0.9815789473684211,
+              "ap": 0.9945646470969504,
+              "test_ms_per_image": 0.1860810126587078
+            },
+            {
+              "category": "zipper",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.09880957007408142,
+              "tp": 108,
+              "fp": 4,
+              "fn": 11,
+              "tn": 28,
+              "recall": 0.907563025210084,
+              "fpr": 0.125,
+              "precision": 0.9642857142857143,
+              "f1": 0.935064935064935,
+              "balanced_accuracy": 0.891281512605042,
+              "accuracy": 0.9006622516556292,
+              "auroc": 0.9608718487394958,
+              "ap": 0.9885743324151757,
+              "test_ms_per_image": 3.191240397352175
+            },
+            {
+              "category": "zipper",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 3.3030922412872314,
+              "tp": 116,
+              "fp": 7,
+              "fn": 3,
+              "tn": 25,
+              "recall": 0.9747899159663865,
+              "fpr": 0.21875,
+              "precision": 0.943089430894309,
+              "f1": 0.9586776859504132,
+              "balanced_accuracy": 0.8780199579831933,
+              "accuracy": 0.9337748344370861,
+              "auroc": 0.9661239495798319,
+              "ap": 0.9894584336365168,
+              "test_ms_per_image": 0.18481523178803363
+            }
+          ]
+        },
+        "locked_holdout": {
+          "summary": [
+            {
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "macro": {
+                "recall": 0.8861604230176672,
+                "fpr": 0.1445220966772691,
+                "precision": 0.9359689691492473,
+                "f1": 0.9008909562875933,
+                "balanced_accuracy": 0.870819163170199,
+                "accuracy": 0.8812456269551178,
+                "auroc": 0.9551819017308749,
+                "ap": 0.9769257966825073
+              },
+              "pooled_counts": {
+                "tp": 544,
+                "fp": 31,
+                "fn": 86,
+                "tn": 205
+              }
+            },
+            {
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "macro": {
+                "recall": 0.7137148707565618,
+                "fpr": 0.12246507324093532,
+                "precision": 0.9492841109507777,
+                "f1": 0.758488499948243,
+                "balanced_accuracy": 0.7956248987578134,
+                "accuracy": 0.7726993620241749,
+                "auroc": 0.8869347285903605,
+                "ap": 0.9468884213002922
+              },
+              "pooled_counts": {
+                "tp": 428,
+                "fp": 22,
+                "fn": 202,
+                "tn": 214
+              }
+            }
+          ],
+          "per_category": [
+            {
+              "category": "bottle",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.052126407623291016,
+              "tp": 32,
+              "fp": 0,
+              "fn": 0,
+              "tn": 10,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 1.0,
+              "balanced_accuracy": 1.0,
+              "accuracy": 1.0,
+              "auroc": 1.0,
+              "ap": 1.0
+            },
+            {
+              "category": "bottle",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 4.566997528076172,
+              "tp": 32,
+              "fp": 0,
+              "fn": 0,
+              "tn": 10,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 1.0,
+              "balanced_accuracy": 1.0,
+              "accuracy": 1.0,
+              "auroc": 1.0,
+              "ap": 1.0
+            },
+            {
+              "category": "cable",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.15241709351539612,
+              "tp": 43,
+              "fp": 6,
+              "fn": 3,
+              "tn": 23,
+              "recall": 0.9347826086956522,
+              "fpr": 0.20689655172413793,
+              "precision": 0.8775510204081632,
+              "f1": 0.9052631578947369,
+              "balanced_accuracy": 0.8639430284857572,
+              "accuracy": 0.88,
+              "auroc": 0.9805097451274364,
+              "ap": 0.989336376147208
+            },
+            {
+              "category": "cable",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 4.810804843902588,
+              "tp": 13,
+              "fp": 1,
+              "fn": 33,
+              "tn": 28,
+              "recall": 0.2826086956521739,
+              "fpr": 0.034482758620689655,
+              "precision": 0.9285714285714286,
+              "f1": 0.43333333333333335,
+              "balanced_accuracy": 0.6240629685157421,
+              "accuracy": 0.5466666666666666,
+              "auroc": 0.7908545727136431,
+              "ap": 0.8631226010730878
+            },
+            {
+              "category": "capsule",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.07474331557750702,
+              "tp": 42,
+              "fp": 1,
+              "fn": 12,
+              "tn": 11,
+              "recall": 0.7777777777777778,
+              "fpr": 0.08333333333333333,
+              "precision": 0.9767441860465116,
+              "f1": 0.865979381443299,
+              "balanced_accuracy": 0.8472222222222222,
+              "accuracy": 0.803030303030303,
+              "auroc": 0.9305555555555556,
+              "ap": 0.9849362789279974
+            },
+            {
+              "category": "capsule",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 6.028713703155518,
+              "tp": 23,
+              "fp": 0,
+              "fn": 31,
+              "tn": 12,
+              "recall": 0.42592592592592593,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 0.5974025974025974,
+              "balanced_accuracy": 0.712962962962963,
+              "accuracy": 0.5303030303030303,
+              "auroc": 0.9182098765432098,
+              "ap": 0.9809511485695555
+            },
+            {
+              "category": "carpet",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.07864735275506973,
+              "tp": 45,
+              "fp": 1,
+              "fn": 0,
+              "tn": 13,
+              "recall": 1.0,
+              "fpr": 0.07142857142857142,
+              "precision": 0.9782608695652174,
+              "f1": 0.989010989010989,
+              "balanced_accuracy": 0.9642857142857143,
+              "accuracy": 0.9830508474576272,
+              "auroc": 1.0,
+              "ap": 1.0
+            },
+            {
+              "category": "carpet",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 3.300342559814453,
+              "tp": 43,
+              "fp": 0,
+              "fn": 2,
+              "tn": 14,
+              "recall": 0.9555555555555556,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 0.9772727272727273,
+              "balanced_accuracy": 0.9777777777777779,
+              "accuracy": 0.9661016949152542,
+              "auroc": 1.0,
+              "ap": 1.0
+            },
+            {
+              "category": "grid",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.09348702430725098,
+              "tp": 27,
+              "fp": 3,
+              "fn": 1,
+              "tn": 8,
+              "recall": 0.9642857142857143,
+              "fpr": 0.2727272727272727,
+              "precision": 0.9,
+              "f1": 0.9310344827586207,
+              "balanced_accuracy": 0.8457792207792209,
+              "accuracy": 0.8974358974358975,
+              "auroc": 0.987012987012987,
+              "ap": 0.9955357142857142
+            },
+            {
+              "category": "grid",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 2.248063802719116,
+              "tp": 26,
+              "fp": 1,
+              "fn": 2,
+              "tn": 10,
+              "recall": 0.9285714285714286,
+              "fpr": 0.09090909090909091,
+              "precision": 0.9629629629629629,
+              "f1": 0.9454545454545454,
+              "balanced_accuracy": 0.9188311688311689,
+              "accuracy": 0.9230769230769231,
+              "auroc": 0.9512987012987012,
+              "ap": 0.9828713917145593
+            },
+            {
+              "category": "hazelnut",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.22407576441764832,
+              "tp": 32,
+              "fp": 0,
+              "fn": 3,
+              "tn": 20,
+              "recall": 0.9142857142857143,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 0.9552238805970149,
+              "balanced_accuracy": 0.9571428571428571,
+              "accuracy": 0.9454545454545454,
+              "auroc": 0.9985714285714286,
+              "ap": 0.9992063492063493
+            },
+            {
+              "category": "hazelnut",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 5.532087326049805,
+              "tp": 1,
+              "fp": 0,
+              "fn": 34,
+              "tn": 20,
+              "recall": 0.02857142857142857,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 0.05555555555555555,
+              "balanced_accuracy": 0.5142857142857142,
+              "accuracy": 0.38181818181818183,
+              "auroc": 0.7842857142857143,
+              "ap": 0.8690280275132064
+            },
+            {
+              "category": "leather",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.05893092229962349,
+              "tp": 46,
+              "fp": 2,
+              "fn": 0,
+              "tn": 14,
+              "recall": 1.0,
+              "fpr": 0.125,
+              "precision": 0.9583333333333334,
+              "f1": 0.9787234042553191,
+              "balanced_accuracy": 0.9375,
+              "accuracy": 0.967741935483871,
+              "auroc": 1.0,
+              "ap": 0.9999999999999999
+            },
+            {
+              "category": "leather",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 3.4719600677490234,
+              "tp": 46,
+              "fp": 2,
+              "fn": 0,
+              "tn": 14,
+              "recall": 1.0,
+              "fpr": 0.125,
+              "precision": 0.9583333333333334,
+              "f1": 0.9787234042553191,
+              "balanced_accuracy": 0.9375,
+              "accuracy": 0.967741935483871,
+              "auroc": 1.0,
+              "ap": 0.9999999999999999
+            },
+            {
+              "category": "metal_nut",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.09315965324640274,
+              "tp": 46,
+              "fp": 1,
+              "fn": 1,
+              "tn": 10,
+              "recall": 0.9787234042553191,
+              "fpr": 0.09090909090909091,
+              "precision": 0.9787234042553191,
+              "f1": 0.9787234042553191,
+              "balanced_accuracy": 0.9439071566731141,
+              "accuracy": 0.9655172413793104,
+              "auroc": 0.990328820116054,
+              "ap": 0.9978785538660916
+            },
+            {
+              "category": "metal_nut",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 2.7593185901641846,
+              "tp": 39,
+              "fp": 0,
+              "fn": 8,
+              "tn": 11,
+              "recall": 0.8297872340425532,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 0.9069767441860465,
+              "balanced_accuracy": 0.9148936170212766,
+              "accuracy": 0.8620689655172413,
+              "auroc": 0.918762088974855,
+              "ap": 0.9830015448003622
+            },
+            {
+              "category": "pill",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.09816236793994904,
+              "tp": 58,
+              "fp": 2,
+              "fn": 13,
+              "tn": 11,
+              "recall": 0.8169014084507042,
+              "fpr": 0.15384615384615385,
+              "precision": 0.9666666666666667,
+              "f1": 0.8854961832061069,
+              "balanced_accuracy": 0.8315276273022751,
+              "accuracy": 0.8214285714285714,
+              "auroc": 0.9014084507042253,
+              "ap": 0.9806334736386417
+            },
+            {
+              "category": "pill",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 4.520728588104248,
+              "tp": 38,
+              "fp": 2,
+              "fn": 33,
+              "tn": 11,
+              "recall": 0.5352112676056338,
+              "fpr": 0.15384615384615385,
+              "precision": 0.95,
+              "f1": 0.6846846846846847,
+              "balanced_accuracy": 0.6906825568797399,
+              "accuracy": 0.5833333333333334,
+              "auroc": 0.7930660888407367,
+              "ap": 0.9412877742209211
+            },
+            {
+              "category": "screw",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.11302850395441055,
+              "tp": 20,
+              "fp": 3,
+              "fn": 39,
+              "tn": 18,
+              "recall": 0.3389830508474576,
+              "fpr": 0.14285714285714285,
+              "precision": 0.8695652173913043,
+              "f1": 0.4878048780487805,
+              "balanced_accuracy": 0.5980629539951574,
+              "accuracy": 0.475,
+              "auroc": 0.7723970944309928,
+              "ap": 0.8616929954399386
+            },
+            {
+              "category": "screw",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 3.5374844074249268,
+              "tp": 10,
+              "fp": 2,
+              "fn": 49,
+              "tn": 19,
+              "recall": 0.1694915254237288,
+              "fpr": 0.09523809523809523,
+              "precision": 0.8333333333333334,
+              "f1": 0.28169014084507044,
+              "balanced_accuracy": 0.5371267150928167,
+              "accuracy": 0.3625,
+              "auroc": 0.4794188861985472,
+              "ap": 0.7541682014726931
+            },
+            {
+              "category": "tile",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.10558509826660156,
+              "tp": 42,
+              "fp": 0,
+              "fn": 0,
+              "tn": 17,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 1.0,
+              "balanced_accuracy": 1.0,
+              "accuracy": 1.0,
+              "auroc": 1.0,
+              "ap": 1.0
+            },
+            {
+              "category": "tile",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 2.9005353450775146,
+              "tp": 42,
+              "fp": 0,
+              "fn": 0,
+              "tn": 17,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 1.0,
+              "balanced_accuracy": 1.0,
+              "accuracy": 1.0,
+              "auroc": 1.0,
+              "ap": 1.0
+            },
+            {
+              "category": "toothbrush",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.08656716346740723,
+              "tp": 15,
+              "fp": 2,
+              "fn": 0,
+              "tn": 4,
+              "recall": 1.0,
+              "fpr": 0.3333333333333333,
+              "precision": 0.8823529411764706,
+              "f1": 0.9375,
+              "balanced_accuracy": 0.8333333333333334,
+              "accuracy": 0.9047619047619048,
+              "auroc": 0.9777777777777779,
+              "ap": 0.992156862745098
+            },
+            {
+              "category": "toothbrush",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 2.9977500438690186,
+              "tp": 15,
+              "fp": 3,
+              "fn": 0,
+              "tn": 3,
+              "recall": 1.0,
+              "fpr": 0.5,
+              "precision": 0.8333333333333334,
+              "f1": 0.9090909090909091,
+              "balanced_accuracy": 0.75,
+              "accuracy": 0.8571428571428571,
+              "auroc": 0.8,
+              "ap": 0.9168704552528082
+            },
+            {
+              "category": "transistor",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.1363638937473297,
+              "tp": 14,
+              "fp": 3,
+              "fn": 6,
+              "tn": 27,
+              "recall": 0.7,
+              "fpr": 0.1,
+              "precision": 0.8235294117647058,
+              "f1": 0.7567567567567568,
+              "balanced_accuracy": 0.7999999999999999,
+              "accuracy": 0.82,
+              "auroc": 0.8733333333333334,
+              "ap": 0.8767394046012468
+            },
+            {
+              "category": "transistor",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 6.259758472442627,
+              "tp": 12,
+              "fp": 0,
+              "fn": 8,
+              "tn": 30,
+              "recall": 0.6,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 0.75,
+              "balanced_accuracy": 0.8,
+              "accuracy": 0.84,
+              "auroc": 0.9533333333333334,
+              "ap": 0.9370962868400949
+            },
+            {
+              "category": "wood",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.14991971850395203,
+              "tp": 30,
+              "fp": 4,
+              "fn": 0,
+              "tn": 6,
+              "recall": 1.0,
+              "fpr": 0.4,
+              "precision": 0.8823529411764706,
+              "f1": 0.9375,
+              "balanced_accuracy": 0.8,
+              "accuracy": 0.9,
+              "auroc": 0.97,
+              "ap": 0.9908886020447887
+            },
+            {
+              "category": "wood",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 2.1436901092529297,
+              "tp": 29,
+              "fp": 4,
+              "fn": 1,
+              "tn": 6,
+              "recall": 0.9666666666666667,
+              "fpr": 0.4,
+              "precision": 0.8787878787878788,
+              "f1": 0.9206349206349206,
+              "balanced_accuracy": 0.7833333333333334,
+              "accuracy": 0.875,
+              "auroc": 0.97,
+              "ap": 0.9908653353814644
+            },
+            {
+              "category": "zipper",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.08513021469116211,
+              "tp": 52,
+              "fp": 3,
+              "fn": 8,
+              "tn": 13,
+              "recall": 0.8666666666666667,
+              "fpr": 0.1875,
+              "precision": 0.9454545454545454,
+              "f1": 0.9043478260869565,
+              "balanced_accuracy": 0.8395833333333333,
+              "accuracy": 0.8552631578947368,
+              "auroc": 0.9458333333333333,
+              "ap": 0.9848823393345353
+            },
+            {
+              "category": "zipper",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 3.3030922412872314,
+              "tp": 59,
+              "fp": 7,
+              "fn": 1,
+              "tn": 9,
+              "recall": 0.9833333333333333,
+              "fpr": 0.4375,
+              "precision": 0.8939393939393939,
+              "f1": 0.9365079365079365,
+              "balanced_accuracy": 0.7729166666666667,
+              "accuracy": 0.8947368421052632,
+              "auroc": 0.9447916666666667,
+              "ap": 0.9840635526656302
+            }
+          ]
+        }
+      }
+    },
+    "320": {
+      "grid": [
+        20,
+        20
+      ],
+      "baseline_report": "results/mainpipeline_320px.json",
+      "protocols": {
+        "default_full_benchmark": {
+          "summary": [
+            {
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "macro": {
+                "recall": 0.8989247271196988,
+                "fpr": 0.09490727570399785,
+                "precision": 0.9589890977504218,
+                "f1": 0.917671137878138,
+                "balanced_accuracy": 0.9020087257078505,
+                "accuracy": 0.9077294419052233,
+                "auroc": 0.9667589783982238,
+                "ap": 0.9791733413143032,
+                "test_ms_per_image": 7.046872534118024
+              },
+              "pooled_counts": {
+                "tp": 1112,
+                "fp": 37,
+                "fn": 146,
+                "tn": 430
+              }
+            },
+            {
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "macro": {
+                "recall": 0.7210451035119063,
+                "fpr": 0.11576525080246741,
+                "precision": 0.9034066089132888,
+                "f1": 0.7643773890561473,
+                "balanced_accuracy": 0.8026399263547194,
+                "accuracy": 0.783792344452859,
+                "auroc": 0.8943415214431641,
+                "ap": 0.9415768237665948,
+                "test_ms_per_image": 0.5099402775127639
+              },
+              "pooled_counts": {
+                "tp": 882,
+                "fp": 39,
+                "fn": 376,
+                "tn": 428
+              }
+            }
+          ],
+          "per_category": [
+            {
+              "category": "bottle",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.11721377819776535,
+              "tp": 63,
+              "fp": 1,
+              "fn": 0,
+              "tn": 19,
+              "recall": 1.0,
+              "fpr": 0.05,
+              "precision": 0.984375,
+              "f1": 0.9921259842519685,
+              "balanced_accuracy": 0.975,
+              "accuracy": 0.9879518072289156,
+              "auroc": 1.0,
+              "ap": 0.9999999999999998,
+              "test_ms_per_image": 7.6932795180704465
+            },
+            {
+              "category": "bottle",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 5.428826808929443,
+              "tp": 62,
+              "fp": 1,
+              "fn": 1,
+              "tn": 19,
+              "recall": 0.9841269841269841,
+              "fpr": 0.05,
+              "precision": 0.9841269841269841,
+              "f1": 0.9841269841269841,
+              "balanced_accuracy": 0.9670634920634921,
+              "accuracy": 0.9759036144578314,
+              "auroc": 0.9992063492063492,
+              "ap": 0.999751984126984,
+              "test_ms_per_image": 0.5196578313243881
+            },
+            {
+              "category": "cable",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.23007208108901978,
+              "tp": 81,
+              "fp": 2,
+              "fn": 11,
+              "tn": 56,
+              "recall": 0.8804347826086957,
+              "fpr": 0.034482758620689655,
+              "precision": 0.9759036144578314,
+              "f1": 0.9257142857142857,
+              "balanced_accuracy": 0.922976011994003,
+              "accuracy": 0.9133333333333333,
+              "auroc": 0.9883808095952025,
+              "ap": 0.9927656006090764,
+              "test_ms_per_image": 7.327546666665512
+            },
+            {
+              "category": "cable",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 5.720149993896484,
+              "tp": 27,
+              "fp": 1,
+              "fn": 65,
+              "tn": 57,
+              "recall": 0.29347826086956524,
+              "fpr": 0.017241379310344827,
+              "precision": 0.9642857142857143,
+              "f1": 0.45,
+              "balanced_accuracy": 0.6381184407796102,
+              "accuracy": 0.56,
+              "auroc": 0.825337331334333,
+              "ap": 0.8814801574653954,
+              "test_ms_per_image": 0.5580573333342423
+            },
+            {
+              "category": "capsule",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.12927861511707306,
+              "tp": 95,
+              "fp": 0,
+              "fn": 14,
+              "tn": 23,
+              "recall": 0.8715596330275229,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 0.9313725490196079,
+              "balanced_accuracy": 0.9357798165137614,
+              "accuracy": 0.8939393939393939,
+              "auroc": 0.9700837654567211,
+              "ap": 0.9940415185440621,
+              "test_ms_per_image": 6.983184848484763
+            },
+            {
+              "category": "capsule",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 6.3969807624816895,
+              "tp": 73,
+              "fp": 2,
+              "fn": 36,
+              "tn": 21,
+              "recall": 0.6697247706422018,
+              "fpr": 0.08695652173913043,
+              "precision": 0.9733333333333334,
+              "f1": 0.7934782608695652,
+              "balanced_accuracy": 0.7913841244515357,
+              "accuracy": 0.7121212121212122,
+              "auroc": 0.9150378938970881,
+              "ap": 0.9802504639313092,
+              "test_ms_per_image": 0.5880340909105585
+            },
+            {
+              "category": "carpet",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.10376232862472534,
+              "tp": 89,
+              "fp": 1,
+              "fn": 0,
+              "tn": 27,
+              "recall": 1.0,
+              "fpr": 0.03571428571428571,
+              "precision": 0.9888888888888889,
+              "f1": 0.994413407821229,
+              "balanced_accuracy": 0.9821428571428571,
+              "accuracy": 0.9914529914529915,
+              "auroc": 1.0,
+              "ap": 1.0,
+              "test_ms_per_image": 6.902160683760166
+            },
+            {
+              "category": "carpet",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 3.4481360912323,
+              "tp": 89,
+              "fp": 0,
+              "fn": 0,
+              "tn": 28,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 1.0,
+              "balanced_accuracy": 1.0,
+              "accuracy": 1.0,
+              "auroc": 1.0,
+              "ap": 1.0,
+              "test_ms_per_image": 0.44872820512670225
+            },
+            {
+              "category": "grid",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.17788593471050262,
+              "tp": 57,
+              "fp": 3,
+              "fn": 0,
+              "tn": 18,
+              "recall": 1.0,
+              "fpr": 0.14285714285714285,
+              "precision": 0.95,
+              "f1": 0.9743589743589743,
+              "balanced_accuracy": 0.9285714285714286,
+              "accuracy": 0.9615384615384616,
+              "auroc": 0.9949874686716793,
+              "ap": 0.9982307463574194,
+              "test_ms_per_image": 7.1289384615435365
+            },
+            {
+              "category": "grid",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 2.5616233348846436,
+              "tp": 55,
+              "fp": 5,
+              "fn": 2,
+              "tn": 16,
+              "recall": 0.9649122807017544,
+              "fpr": 0.23809523809523808,
+              "precision": 0.9166666666666666,
+              "f1": 0.9401709401709402,
+              "balanced_accuracy": 0.8634085213032581,
+              "accuracy": 0.9102564102564102,
+              "auroc": 0.9724310776942355,
+              "ap": 0.9903450277094141,
+              "test_ms_per_image": 0.4503141025662234
+            },
+            {
+              "category": "hazelnut",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.2792728841304779,
+              "tp": 70,
+              "fp": 1,
+              "fn": 0,
+              "tn": 39,
+              "recall": 1.0,
+              "fpr": 0.025,
+              "precision": 0.9859154929577465,
+              "f1": 0.9929078014184397,
+              "balanced_accuracy": 0.9875,
+              "accuracy": 0.990909090909091,
+              "auroc": 0.9971428571428571,
+              "ap": 0.9983049234146488,
+              "test_ms_per_image": 6.864716363634216
+            },
+            {
+              "category": "hazelnut",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 9.288066864013672,
+              "tp": 1,
+              "fp": 2,
+              "fn": 69,
+              "tn": 38,
+              "recall": 0.014285714285714285,
+              "fpr": 0.05,
+              "precision": 0.3333333333333333,
+              "f1": 0.0273972602739726,
+              "balanced_accuracy": 0.4821428571428571,
+              "accuracy": 0.35454545454545455,
+              "auroc": 0.6535714285714286,
+              "ap": 0.713289811023368,
+              "test_ms_per_image": 0.535397272725194
+            },
+            {
+              "category": "leather",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.1156405434012413,
+              "tp": 92,
+              "fp": 0,
+              "fn": 0,
+              "tn": 32,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 1.0,
+              "balanced_accuracy": 1.0,
+              "accuracy": 1.0,
+              "auroc": 1.0,
+              "ap": 1.0000000000000002,
+              "test_ms_per_image": 6.769755645164408
+            },
+            {
+              "category": "leather",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 5.023040771484375,
+              "tp": 92,
+              "fp": 0,
+              "fn": 0,
+              "tn": 32,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 1.0,
+              "balanced_accuracy": 1.0,
+              "accuracy": 1.0,
+              "auroc": 1.0,
+              "ap": 1.0000000000000002,
+              "test_ms_per_image": 0.5728040322567047
+            },
+            {
+              "category": "metal_nut",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.14637194573879242,
+              "tp": 92,
+              "fp": 1,
+              "fn": 1,
+              "tn": 21,
+              "recall": 0.989247311827957,
+              "fpr": 0.045454545454545456,
+              "precision": 0.989247311827957,
+              "f1": 0.989247311827957,
+              "balanced_accuracy": 0.9718963831867058,
+              "accuracy": 0.9826086956521739,
+              "auroc": 0.9946236559139785,
+              "ap": 0.9988626964433416,
+              "test_ms_per_image": 7.068552173915004
+            },
+            {
+              "category": "metal_nut",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 3.078052282333374,
+              "tp": 80,
+              "fp": 4,
+              "fn": 13,
+              "tn": 18,
+              "recall": 0.8602150537634409,
+              "fpr": 0.18181818181818182,
+              "precision": 0.9523809523809523,
+              "f1": 0.903954802259887,
+              "balanced_accuracy": 0.8391984359726296,
+              "accuracy": 0.8521739130434782,
+              "auroc": 0.9213098729227761,
+              "ap": 0.9823148874120051,
+              "test_ms_per_image": 0.5490373913032628
+            },
+            {
+              "category": "pill",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.14682035148143768,
+              "tp": 122,
+              "fp": 3,
+              "fn": 19,
+              "tn": 23,
+              "recall": 0.8652482269503546,
+              "fpr": 0.11538461538461539,
+              "precision": 0.976,
+              "f1": 0.9172932330827067,
+              "balanced_accuracy": 0.8749318057828697,
+              "accuracy": 0.8682634730538922,
+              "auroc": 0.9478996181123841,
+              "ap": 0.9892326678438212,
+              "test_ms_per_image": 7.171610179641189
+            },
+            {
+              "category": "pill",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 6.705270767211914,
+              "tp": 91,
+              "fp": 3,
+              "fn": 50,
+              "tn": 23,
+              "recall": 0.6453900709219859,
+              "fpr": 0.11538461538461539,
+              "precision": 0.9680851063829787,
+              "f1": 0.774468085106383,
+              "balanced_accuracy": 0.7650027277686853,
+              "accuracy": 0.6826347305389222,
+              "auroc": 0.8884342607746863,
+              "ap": 0.9721054801108314,
+              "test_ms_per_image": 0.5486269461079121
+            },
+            {
+              "category": "screw",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.1892251819372177,
+              "tp": 41,
+              "fp": 3,
+              "fn": 78,
+              "tn": 38,
+              "recall": 0.3445378151260504,
+              "fpr": 0.07317073170731707,
+              "precision": 0.9318181818181818,
+              "f1": 0.5030674846625767,
+              "balanced_accuracy": 0.6356835417093667,
+              "accuracy": 0.49375,
+              "auroc": 0.7503586800573887,
+              "ap": 0.8695100599705942,
+              "test_ms_per_image": 7.27758624999808
+            },
+            {
+              "category": "screw",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 3.6497819423675537,
+              "tp": 12,
+              "fp": 4,
+              "fn": 107,
+              "tn": 37,
+              "recall": 0.10084033613445378,
+              "fpr": 0.0975609756097561,
+              "precision": 0.75,
+              "f1": 0.17777777777777778,
+              "balanced_accuracy": 0.5016396802623488,
+              "accuracy": 0.30625,
+              "auroc": 0.47202295552367285,
+              "ap": 0.7353398558414177,
+              "test_ms_per_image": 0.4482975000001943
+            },
+            {
+              "category": "tile",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.15118718147277832,
+              "tp": 84,
+              "fp": 3,
+              "fn": 0,
+              "tn": 30,
+              "recall": 1.0,
+              "fpr": 0.09090909090909091,
+              "precision": 0.9655172413793104,
+              "f1": 0.9824561403508771,
+              "balanced_accuracy": 0.9545454545454546,
+              "accuracy": 0.9743589743589743,
+              "auroc": 1.0,
+              "ap": 0.9999999999999998,
+              "test_ms_per_image": 6.911449572648535
+            },
+            {
+              "category": "tile",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 3.11381459236145,
+              "tp": 84,
+              "fp": 2,
+              "fn": 0,
+              "tn": 31,
+              "recall": 1.0,
+              "fpr": 0.06060606060606061,
+              "precision": 0.9767441860465116,
+              "f1": 0.9882352941176471,
+              "balanced_accuracy": 0.9696969696969697,
+              "accuracy": 0.9829059829059829,
+              "auroc": 0.9996392496392497,
+              "ap": 0.9998599439775908,
+              "test_ms_per_image": 0.5388145299136348
+            },
+            {
+              "category": "toothbrush",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.17343036830425262,
+              "tp": 29,
+              "fp": 2,
+              "fn": 1,
+              "tn": 10,
+              "recall": 0.9666666666666667,
+              "fpr": 0.16666666666666666,
+              "precision": 0.9354838709677419,
+              "f1": 0.9508196721311475,
+              "balanced_accuracy": 0.9,
+              "accuracy": 0.9285714285714286,
+              "auroc": 0.9916666666666667,
+              "ap": 0.996969696969697,
+              "test_ms_per_image": 6.742230952373315
+            },
+            {
+              "category": "toothbrush",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 4.858165740966797,
+              "tp": 25,
+              "fp": 3,
+              "fn": 5,
+              "tn": 9,
+              "recall": 0.8333333333333334,
+              "fpr": 0.25,
+              "precision": 0.8928571428571429,
+              "f1": 0.8620689655172413,
+              "balanced_accuracy": 0.7916666666666667,
+              "accuracy": 0.8095238095238095,
+              "auroc": 0.8888888888888888,
+              "ap": 0.9565237464733827,
+              "test_ms_per_image": 0.45994761904651005
+            },
+            {
+              "category": "transistor",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.2136620432138443,
+              "tp": 25,
+              "fp": 4,
+              "fn": 15,
+              "tn": 56,
+              "recall": 0.625,
+              "fpr": 0.06666666666666667,
+              "precision": 0.8620689655172413,
+              "f1": 0.7246376811594203,
+              "balanced_accuracy": 0.7791666666666667,
+              "accuracy": 0.81,
+              "auroc": 0.9108333333333334,
+              "ap": 0.8629470777116708,
+              "test_ms_per_image": 6.653645000001234
+            },
+            {
+              "category": "transistor",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 8.903990745544434,
+              "tp": 21,
+              "fp": 0,
+              "fn": 19,
+              "tn": 60,
+              "recall": 0.525,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 0.6885245901639344,
+              "balanced_accuracy": 0.7625,
+              "accuracy": 0.81,
+              "auroc": 0.9341666666666667,
+              "ap": 0.9308411312370232,
+              "test_ms_per_image": 0.39296200000080717
+            },
+            {
+              "category": "wood",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.2086665779352188,
+              "tp": 60,
+              "fp": 8,
+              "fn": 0,
+              "tn": 11,
+              "recall": 1.0,
+              "fpr": 0.42105263157894735,
+              "precision": 0.8823529411764706,
+              "f1": 0.9375,
+              "balanced_accuracy": 0.7894736842105263,
+              "accuracy": 0.8987341772151899,
+              "auroc": 0.9824561403508771,
+              "ap": 0.9943054821932144,
+              "test_ms_per_image": 6.893873417723199
+            },
+            {
+              "category": "wood",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 2.229688882827759,
+              "tp": 60,
+              "fp": 10,
+              "fn": 0,
+              "tn": 9,
+              "recall": 1.0,
+              "fpr": 0.5263157894736842,
+              "precision": 0.8571428571428571,
+              "f1": 0.9230769230769231,
+              "balanced_accuracy": 0.736842105263158,
+              "accuracy": 0.8734177215189873,
+              "auroc": 0.981578947368421,
+              "ap": 0.9942890684042903,
+              "test_ms_per_image": 0.42346835443477404
+            },
+            {
+              "category": "zipper",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.12292220443487167,
+              "tp": 112,
+              "fp": 5,
+              "fn": 7,
+              "tn": 27,
+              "recall": 0.9411764705882353,
+              "fpr": 0.15625,
+              "precision": 0.9572649572649573,
+              "f1": 0.9491525423728814,
+              "balanced_accuracy": 0.8924632352941176,
+              "accuracy": 0.9205298013245033,
+              "auroc": 0.9729516806722689,
+              "ap": 0.9924296496570071,
+              "test_ms_per_image": 7.314558278146751
+            },
+            {
+              "category": "zipper",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 5.423022747039795,
+              "tp": 110,
+              "fp": 2,
+              "fn": 9,
+              "tn": 30,
+              "recall": 0.9243697478991597,
+              "fpr": 0.0625,
+              "precision": 0.9821428571428571,
+              "f1": 0.9523809523809523,
+              "balanced_accuracy": 0.9309348739495799,
+              "accuracy": 0.9271523178807947,
+              "auroc": 0.9634978991596639,
+              "ap": 0.9872607987859098,
+              "test_ms_per_image": 0.6149569536403501
+            }
+          ]
+        },
+        "locked_holdout": {
+          "summary": [
+            {
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "macro": {
+                "recall": 0.9264991074571377,
+                "fpr": 0.1282763151880799,
+                "precision": 0.9546882333466561,
+                "f1": 0.9333815690519216,
+                "balanced_accuracy": 0.899111396134529,
+                "accuracy": 0.9185017412188505,
+                "auroc": 0.9640847234434304,
+                "ap": 0.9799394694472003
+              },
+              "pooled_counts": {
+                "tp": 577,
+                "fp": 22,
+                "fn": 53,
+                "tn": 214
+              }
+            },
+            {
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "macro": {
+                "recall": 0.7390144379722423,
+                "fpr": 0.1404544531420799,
+                "precision": 0.8693705261023545,
+                "f1": 0.7736106519387886,
+                "balanced_accuracy": 0.7992799924150812,
+                "accuracy": 0.7870463390328813,
+                "auroc": 0.8999508572088284,
+                "ap": 0.9520049725235652
+              },
+              "pooled_counts": {
+                "tp": 448,
+                "fp": 24,
+                "fn": 182,
+                "tn": 212
+              }
+            }
+          ],
+          "per_category": [
+            {
+              "category": "bottle",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.08965053409337997,
+              "tp": 32,
+              "fp": 1,
+              "fn": 0,
+              "tn": 9,
+              "recall": 1.0,
+              "fpr": 0.1,
+              "precision": 0.9696969696969697,
+              "f1": 0.9846153846153847,
+              "balanced_accuracy": 0.95,
+              "accuracy": 0.9761904761904762,
+              "auroc": 1.0,
+              "ap": 1.0
+            },
+            {
+              "category": "bottle",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 5.428826808929443,
+              "tp": 32,
+              "fp": 0,
+              "fn": 0,
+              "tn": 10,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 1.0,
+              "balanced_accuracy": 1.0,
+              "accuracy": 1.0,
+              "auroc": 1.0,
+              "ap": 1.0
+            },
+            {
+              "category": "cable",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.19778349995613098,
+              "tp": 44,
+              "fp": 0,
+              "fn": 2,
+              "tn": 29,
+              "recall": 0.9565217391304348,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 0.9777777777777777,
+              "balanced_accuracy": 0.9782608695652174,
+              "accuracy": 0.9733333333333334,
+              "auroc": 0.9955022488755623,
+              "ap": 0.9973103371783495
+            },
+            {
+              "category": "cable",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 5.720149993896484,
+              "tp": 15,
+              "fp": 1,
+              "fn": 31,
+              "tn": 28,
+              "recall": 0.32608695652173914,
+              "fpr": 0.034482758620689655,
+              "precision": 0.9375,
+              "f1": 0.4838709677419355,
+              "balanced_accuracy": 0.6458020989505248,
+              "accuracy": 0.5733333333333334,
+              "auroc": 0.8508245877061469,
+              "ap": 0.9042046220273929
+            },
+            {
+              "category": "capsule",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.09966649860143661,
+              "tp": 52,
+              "fp": 1,
+              "fn": 2,
+              "tn": 11,
+              "recall": 0.9629629629629629,
+              "fpr": 0.08333333333333333,
+              "precision": 0.9811320754716981,
+              "f1": 0.9719626168224299,
+              "balanced_accuracy": 0.9398148148148148,
+              "accuracy": 0.9545454545454546,
+              "auroc": 0.9891975308641976,
+              "ap": 0.9978052126200274
+            },
+            {
+              "category": "capsule",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 6.3969807624816895,
+              "tp": 34,
+              "fp": 1,
+              "fn": 20,
+              "tn": 11,
+              "recall": 0.6296296296296297,
+              "fpr": 0.08333333333333333,
+              "precision": 0.9714285714285714,
+              "f1": 0.7640449438202247,
+              "balanced_accuracy": 0.7731481481481483,
+              "accuracy": 0.6818181818181818,
+              "auroc": 0.9444444444444444,
+              "ap": 0.9847618789711385
+            },
+            {
+              "category": "carpet",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.09107999503612518,
+              "tp": 45,
+              "fp": 1,
+              "fn": 0,
+              "tn": 13,
+              "recall": 1.0,
+              "fpr": 0.07142857142857142,
+              "precision": 0.9782608695652174,
+              "f1": 0.989010989010989,
+              "balanced_accuracy": 0.9642857142857143,
+              "accuracy": 0.9830508474576272,
+              "auroc": 1.0,
+              "ap": 1.0
+            },
+            {
+              "category": "carpet",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 3.4481360912323,
+              "tp": 45,
+              "fp": 0,
+              "fn": 0,
+              "tn": 14,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 1.0,
+              "balanced_accuracy": 1.0,
+              "accuracy": 1.0,
+              "auroc": 1.0,
+              "ap": 1.0
+            },
+            {
+              "category": "grid",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.14640402793884277,
+              "tp": 28,
+              "fp": 1,
+              "fn": 0,
+              "tn": 10,
+              "recall": 1.0,
+              "fpr": 0.09090909090909091,
+              "precision": 0.9655172413793104,
+              "f1": 0.9824561403508771,
+              "balanced_accuracy": 0.9545454545454546,
+              "accuracy": 0.9743589743589743,
+              "auroc": 1.0,
+              "ap": 0.9999999999999999
+            },
+            {
+              "category": "grid",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 2.5616233348846436,
+              "tp": 26,
+              "fp": 1,
+              "fn": 2,
+              "tn": 10,
+              "recall": 0.9285714285714286,
+              "fpr": 0.09090909090909091,
+              "precision": 0.9629629629629629,
+              "f1": 0.9454545454545454,
+              "balanced_accuracy": 0.9188311688311689,
+              "accuracy": 0.9230769230769231,
+              "auroc": 0.9642857142857143,
+              "ap": 0.9858065108363144
+            },
+            {
+              "category": "hazelnut",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.2557252049446106,
+              "tp": 35,
+              "fp": 0,
+              "fn": 0,
+              "tn": 20,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 1.0,
+              "balanced_accuracy": 1.0,
+              "accuracy": 1.0,
+              "auroc": 1.0,
+              "ap": 1.0
+            },
+            {
+              "category": "hazelnut",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 9.288066864013672,
+              "tp": 0,
+              "fp": 0,
+              "fn": 35,
+              "tn": 20,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "precision": 0.0,
+              "f1": 0.0,
+              "balanced_accuracy": 0.5,
+              "accuracy": 0.36363636363636365,
+              "auroc": 0.7328571428571429,
+              "ap": 0.830762961686455
+            },
+            {
+              "category": "leather",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.08462035655975342,
+              "tp": 46,
+              "fp": 0,
+              "fn": 0,
+              "tn": 16,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 1.0,
+              "balanced_accuracy": 1.0,
+              "accuracy": 1.0,
+              "auroc": 1.0,
+              "ap": 0.9999999999999999
+            },
+            {
+              "category": "leather",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 5.023040771484375,
+              "tp": 46,
+              "fp": 0,
+              "fn": 0,
+              "tn": 16,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 1.0,
+              "balanced_accuracy": 1.0,
+              "accuracy": 1.0,
+              "auroc": 1.0,
+              "ap": 0.9999999999999999
+            },
+            {
+              "category": "metal_nut",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.12310006469488144,
+              "tp": 47,
+              "fp": 1,
+              "fn": 0,
+              "tn": 10,
+              "recall": 1.0,
+              "fpr": 0.09090909090909091,
+              "precision": 0.9791666666666666,
+              "f1": 0.9894736842105263,
+              "balanced_accuracy": 0.9545454545454546,
+              "accuracy": 0.9827586206896551,
+              "auroc": 1.0,
+              "ap": 1.0
+            },
+            {
+              "category": "metal_nut",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 3.078052282333374,
+              "tp": 40,
+              "fp": 2,
+              "fn": 7,
+              "tn": 9,
+              "recall": 0.851063829787234,
+              "fpr": 0.18181818181818182,
+              "precision": 0.9523809523809523,
+              "f1": 0.898876404494382,
+              "balanced_accuracy": 0.834622823984526,
+              "accuracy": 0.8448275862068966,
+              "auroc": 0.9148936170212765,
+              "ap": 0.9819240353760991
+            },
+            {
+              "category": "pill",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.11283457279205322,
+              "tp": 63,
+              "fp": 2,
+              "fn": 8,
+              "tn": 11,
+              "recall": 0.8873239436619719,
+              "fpr": 0.15384615384615385,
+              "precision": 0.9692307692307692,
+              "f1": 0.9264705882352942,
+              "balanced_accuracy": 0.8667388949079091,
+              "accuracy": 0.8809523809523809,
+              "auroc": 0.9436619718309859,
+              "ap": 0.9887724379768299
+            },
+            {
+              "category": "pill",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 6.705270767211914,
+              "tp": 46,
+              "fp": 3,
+              "fn": 25,
+              "tn": 10,
+              "recall": 0.647887323943662,
+              "fpr": 0.23076923076923078,
+              "precision": 0.9387755102040817,
+              "f1": 0.7666666666666667,
+              "balanced_accuracy": 0.7085590465872156,
+              "accuracy": 0.6666666666666666,
+              "auroc": 0.828819068255688,
+              "ap": 0.9555717692257772
+            },
+            {
+              "category": "screw",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.14826107025146484,
+              "tp": 26,
+              "fp": 2,
+              "fn": 33,
+              "tn": 19,
+              "recall": 0.4406779661016949,
+              "fpr": 0.09523809523809523,
+              "precision": 0.9285714285714286,
+              "f1": 0.5977011494252874,
+              "balanced_accuracy": 0.6727199354317999,
+              "accuracy": 0.5625,
+              "auroc": 0.6989507667473769,
+              "ap": 0.8394012620282525
+            },
+            {
+              "category": "screw",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 3.6497819423675537,
+              "tp": 7,
+              "fp": 3,
+              "fn": 52,
+              "tn": 18,
+              "recall": 0.11864406779661017,
+              "fpr": 0.14285714285714285,
+              "precision": 0.7,
+              "f1": 0.2028985507246377,
+              "balanced_accuracy": 0.48789346246973364,
+              "accuracy": 0.3125,
+              "auroc": 0.5359160613397902,
+              "ap": 0.7489766337701745
+            },
+            {
+              "category": "tile",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.1315918266773224,
+              "tp": 42,
+              "fp": 2,
+              "fn": 0,
+              "tn": 15,
+              "recall": 1.0,
+              "fpr": 0.11764705882352941,
+              "precision": 0.9545454545454546,
+              "f1": 0.9767441860465116,
+              "balanced_accuracy": 0.9411764705882353,
+              "accuracy": 0.9661016949152542,
+              "auroc": 1.0,
+              "ap": 1.0
+            },
+            {
+              "category": "tile",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 3.11381459236145,
+              "tp": 42,
+              "fp": 2,
+              "fn": 0,
+              "tn": 15,
+              "recall": 1.0,
+              "fpr": 0.11764705882352941,
+              "precision": 0.9545454545454546,
+              "f1": 0.9767441860465116,
+              "balanced_accuracy": 0.9411764705882353,
+              "accuracy": 0.9661016949152542,
+              "auroc": 1.0,
+              "ap": 1.0
+            },
+            {
+              "category": "toothbrush",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.15070919692516327,
+              "tp": 14,
+              "fp": 3,
+              "fn": 1,
+              "tn": 3,
+              "recall": 0.9333333333333333,
+              "fpr": 0.5,
+              "precision": 0.8235294117647058,
+              "f1": 0.875,
+              "balanced_accuracy": 0.7166666666666667,
+              "accuracy": 0.8095238095238095,
+              "auroc": 0.9666666666666667,
+              "ap": 0.9888888888888889
+            },
+            {
+              "category": "toothbrush",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 4.858165740966797,
+              "tp": 14,
+              "fp": 3,
+              "fn": 1,
+              "tn": 3,
+              "recall": 0.9333333333333333,
+              "fpr": 0.5,
+              "precision": 0.8235294117647058,
+              "f1": 0.875,
+              "balanced_accuracy": 0.7166666666666667,
+              "accuracy": 0.8095238095238095,
+              "auroc": 0.8555555555555555,
+              "ap": 0.9449711399711398
+            },
+            {
+              "category": "transistor",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.17037710547447205,
+              "tp": 15,
+              "fp": 1,
+              "fn": 5,
+              "tn": 29,
+              "recall": 0.75,
+              "fpr": 0.03333333333333333,
+              "precision": 0.9375,
+              "f1": 0.8333333333333334,
+              "balanced_accuracy": 0.8583333333333333,
+              "accuracy": 0.88,
+              "auroc": 0.9416666666666667,
+              "ap": 0.9107987832823026
+            },
+            {
+              "category": "transistor",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 8.903990745544434,
+              "tp": 14,
+              "fp": 0,
+              "fn": 6,
+              "tn": 30,
+              "recall": 0.7,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 0.8235294117647058,
+              "balanced_accuracy": 0.85,
+              "accuracy": 0.88,
+              "auroc": 0.9733333333333333,
+              "ap": 0.9777777777777779
+            },
+            {
+              "category": "wood",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.18422956764698029,
+              "tp": 30,
+              "fp": 4,
+              "fn": 0,
+              "tn": 6,
+              "recall": 1.0,
+              "fpr": 0.4,
+              "precision": 0.8823529411764706,
+              "f1": 0.9375,
+              "balanced_accuracy": 0.8,
+              "accuracy": 0.9,
+              "auroc": 0.96,
+              "ap": 0.9863491508547999
+            },
+            {
+              "category": "wood",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 2.229688882827759,
+              "tp": 30,
+              "fp": 6,
+              "fn": 0,
+              "tn": 4,
+              "recall": 1.0,
+              "fpr": 0.6,
+              "precision": 0.8333333333333334,
+              "f1": 0.9090909090909091,
+              "balanced_accuracy": 0.7,
+              "accuracy": 0.85,
+              "auroc": 0.9566666666666667,
+              "ap": 0.9853746884892085
+            },
+            {
+              "category": "zipper",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.09377634525299072,
+              "tp": 58,
+              "fp": 3,
+              "fn": 2,
+              "tn": 13,
+              "recall": 0.9666666666666667,
+              "fpr": 0.1875,
+              "precision": 0.9508196721311475,
+              "f1": 0.9586776859504132,
+              "balanced_accuracy": 0.8895833333333334,
+              "accuracy": 0.9342105263157895,
+              "auroc": 0.965625,
+              "ap": 0.9897659688785537
+            },
+            {
+              "category": "zipper",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 5.423022747039795,
+              "tp": 57,
+              "fp": 2,
+              "fn": 3,
+              "tn": 14,
+              "recall": 0.95,
+              "fpr": 0.125,
+              "precision": 0.9661016949152542,
+              "f1": 0.957983193277311,
+              "balanced_accuracy": 0.9125,
+              "accuracy": 0.9342105263157895,
+              "auroc": 0.9416666666666667,
+              "ap": 0.9799425697220004
+            }
+          ]
+        }
+      }
+    },
+    "448": {
+      "grid": [
+        28,
+        28
+      ],
+      "baseline_report": "results/mainpipeline_448px.json",
+      "protocols": {
+        "default_full_benchmark": {
+          "summary": [
+            {
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "macro": {
+                "recall": 0.903106720389074,
+                "fpr": 0.11438036431138242,
+                "precision": 0.9517078906440575,
+                "f1": 0.920522449630036,
+                "balanced_accuracy": 0.8943631780388458,
+                "accuracy": 0.9022774499590639,
+                "auroc": 0.9664914171564132,
+                "ap": 0.9830066706519526,
+                "test_ms_per_image": 15.475805292852337
+              },
+              "pooled_counts": {
+                "tp": 1111,
+                "fp": 49,
+                "fn": 147,
+                "tn": 418
+              }
+            },
+            {
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "macro": {
+                "recall": 0.7016919114145046,
+                "fpr": 0.09698042930106053,
+                "precision": 0.9335159103059218,
+                "f1": 0.7484186032199551,
+                "balanced_accuracy": 0.8023557410567221,
+                "accuracy": 0.770827388577451,
+                "auroc": 0.8867073979534111,
+                "ap": 0.9378948417988184,
+                "test_ms_per_image": 1.1280194974015971
+              },
+              "pooled_counts": {
+                "tp": 840,
+                "fp": 34,
+                "fn": 418,
+                "tn": 433
+              }
+            }
+          ],
+          "per_category": [
+            {
+              "category": "bottle",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.11476237326860428,
+              "tp": 63,
+              "fp": 2,
+              "fn": 0,
+              "tn": 18,
+              "recall": 1.0,
+              "fpr": 0.1,
+              "precision": 0.9692307692307692,
+              "f1": 0.984375,
+              "balanced_accuracy": 0.95,
+              "accuracy": 0.9759036144578314,
+              "auroc": 1.0,
+              "ap": 0.9999999999999998,
+              "test_ms_per_image": 14.230381927704746
+            },
+            {
+              "category": "bottle",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 6.580256938934326,
+              "tp": 63,
+              "fp": 1,
+              "fn": 0,
+              "tn": 19,
+              "recall": 1.0,
+              "fpr": 0.05,
+              "precision": 0.984375,
+              "f1": 0.9921259842519685,
+              "balanced_accuracy": 0.975,
+              "accuracy": 0.9879518072289156,
+              "auroc": 0.9992063492063492,
+              "ap": 0.999751984126984,
+              "test_ms_per_image": 0.8072975903584837
+            },
+            {
+              "category": "cable",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.23778687417507172,
+              "tp": 88,
+              "fp": 5,
+              "fn": 4,
+              "tn": 53,
+              "recall": 0.9565217391304348,
+              "fpr": 0.08620689655172414,
+              "precision": 0.946236559139785,
+              "f1": 0.9513513513513514,
+              "balanced_accuracy": 0.9351574212893553,
+              "accuracy": 0.94,
+              "auroc": 0.9887556221889056,
+              "ap": 0.9933924213481684,
+              "test_ms_per_image": 14.660698666666576
+            },
+            {
+              "category": "cable",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 6.348127365112305,
+              "tp": 18,
+              "fp": 0,
+              "fn": 74,
+              "tn": 58,
+              "recall": 0.1956521739130435,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 0.32727272727272727,
+              "balanced_accuracy": 0.5978260869565217,
+              "accuracy": 0.5066666666666667,
+              "auroc": 0.8184032983508245,
+              "ap": 0.8772790346111816,
+              "test_ms_per_image": 1.0504233333328254
+            },
+            {
+              "category": "capsule",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.18264226615428925,
+              "tp": 83,
+              "fp": 1,
+              "fn": 26,
+              "tn": 22,
+              "recall": 0.7614678899082569,
+              "fpr": 0.043478260869565216,
+              "precision": 0.9880952380952381,
+              "f1": 0.8601036269430051,
+              "balanced_accuracy": 0.8589948145193459,
+              "accuracy": 0.7954545454545454,
+              "auroc": 0.9301954527323495,
+              "ap": 0.9848359519062415,
+              "test_ms_per_image": 14.122366666662966
+            },
+            {
+              "category": "capsule",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 8.321075439453125,
+              "tp": 74,
+              "fp": 1,
+              "fn": 35,
+              "tn": 22,
+              "recall": 0.6788990825688074,
+              "fpr": 0.043478260869565216,
+              "precision": 0.9866666666666667,
+              "f1": 0.8043478260869565,
+              "balanced_accuracy": 0.817710410849621,
+              "accuracy": 0.7272727272727273,
+              "auroc": 0.8986836856800957,
+              "ap": 0.9744425283129676,
+              "test_ms_per_image": 0.9480530303046014
+            },
+            {
+              "category": "carpet",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.12581120431423187,
+              "tp": 89,
+              "fp": 4,
+              "fn": 0,
+              "tn": 24,
+              "recall": 1.0,
+              "fpr": 0.14285714285714285,
+              "precision": 0.956989247311828,
+              "f1": 0.978021978021978,
+              "balanced_accuracy": 0.9285714285714286,
+              "accuracy": 0.9658119658119658,
+              "auroc": 1.0,
+              "ap": 1.0,
+              "test_ms_per_image": 21.14859914529675
+            },
+            {
+              "category": "carpet",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 4.727092266082764,
+              "tp": 89,
+              "fp": 2,
+              "fn": 0,
+              "tn": 26,
+              "recall": 1.0,
+              "fpr": 0.07142857142857142,
+              "precision": 0.978021978021978,
+              "f1": 0.9888888888888889,
+              "balanced_accuracy": 0.9642857142857143,
+              "accuracy": 0.9829059829059829,
+              "auroc": 1.0,
+              "ap": 1.0,
+              "test_ms_per_image": 1.9815658119673922
+            },
+            {
+              "category": "grid",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.2155047208070755,
+              "tp": 57,
+              "fp": 4,
+              "fn": 0,
+              "tn": 17,
+              "recall": 1.0,
+              "fpr": 0.19047619047619047,
+              "precision": 0.9344262295081968,
+              "f1": 0.9661016949152542,
+              "balanced_accuracy": 0.9047619047619048,
+              "accuracy": 0.9487179487179487,
+              "auroc": 0.9974937343358397,
+              "ap": 0.9991228070175442,
+              "test_ms_per_image": 22.00974743589494
+            },
+            {
+              "category": "grid",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 2.420099973678589,
+              "tp": 56,
+              "fp": 9,
+              "fn": 1,
+              "tn": 12,
+              "recall": 0.9824561403508771,
+              "fpr": 0.42857142857142855,
+              "precision": 0.8615384615384616,
+              "f1": 0.9180327868852459,
+              "balanced_accuracy": 0.7769423558897243,
+              "accuracy": 0.8717948717948718,
+              "auroc": 0.9874686716791979,
+              "ap": 0.996232860381743,
+              "test_ms_per_image": 1.4476243589762396
+            },
+            {
+              "category": "hazelnut",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.3372054398059845,
+              "tp": 70,
+              "fp": 1,
+              "fn": 0,
+              "tn": 39,
+              "recall": 1.0,
+              "fpr": 0.025,
+              "precision": 0.9859154929577465,
+              "f1": 0.9929078014184397,
+              "balanced_accuracy": 0.9875,
+              "accuracy": 0.990909090909091,
+              "auroc": 0.9985714285714286,
+              "ap": 0.9991775877527984,
+              "test_ms_per_image": 20.406482727271808
+            },
+            {
+              "category": "hazelnut",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 12.14922046661377,
+              "tp": 5,
+              "fp": 2,
+              "fn": 65,
+              "tn": 38,
+              "recall": 0.07142857142857142,
+              "fpr": 0.05,
+              "precision": 0.7142857142857143,
+              "f1": 0.12987012987012986,
+              "balanced_accuracy": 0.5107142857142857,
+              "accuracy": 0.39090909090909093,
+              "auroc": 0.5742857142857143,
+              "ap": 0.6625188974630701,
+              "test_ms_per_image": 1.7569790909130296
+            },
+            {
+              "category": "leather",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.14148618280887604,
+              "tp": 92,
+              "fp": 1,
+              "fn": 0,
+              "tn": 31,
+              "recall": 1.0,
+              "fpr": 0.03125,
+              "precision": 0.989247311827957,
+              "f1": 0.9945945945945946,
+              "balanced_accuracy": 0.984375,
+              "accuracy": 0.9919354838709677,
+              "auroc": 1.0,
+              "ap": 1.0000000000000002,
+              "test_ms_per_image": 14.097501612908555
+            },
+            {
+              "category": "leather",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 5.179717540740967,
+              "tp": 92,
+              "fp": 1,
+              "fn": 0,
+              "tn": 31,
+              "recall": 1.0,
+              "fpr": 0.03125,
+              "precision": 0.989247311827957,
+              "f1": 0.9945945945945946,
+              "balanced_accuracy": 0.984375,
+              "accuracy": 0.9919354838709677,
+              "auroc": 1.0,
+              "ap": 1.0000000000000002,
+              "test_ms_per_image": 1.060630645160047
+            },
+            {
+              "category": "metal_nut",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.1879434585571289,
+              "tp": 90,
+              "fp": 2,
+              "fn": 3,
+              "tn": 20,
+              "recall": 0.967741935483871,
+              "fpr": 0.09090909090909091,
+              "precision": 0.9782608695652174,
+              "f1": 0.972972972972973,
+              "balanced_accuracy": 0.9384164222873901,
+              "accuracy": 0.9565217391304348,
+              "auroc": 0.9960899315738025,
+              "ap": 0.9990965689732167,
+              "test_ms_per_image": 13.797320000001333
+            },
+            {
+              "category": "metal_nut",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 3.935082197189331,
+              "tp": 75,
+              "fp": 2,
+              "fn": 18,
+              "tn": 20,
+              "recall": 0.8064516129032258,
+              "fpr": 0.09090909090909091,
+              "precision": 0.974025974025974,
+              "f1": 0.8823529411764706,
+              "balanced_accuracy": 0.8577712609970675,
+              "accuracy": 0.8260869565217391,
+              "auroc": 0.9110459433040078,
+              "ap": 0.9793811656592946,
+              "test_ms_per_image": 0.8990591304293206
+            },
+            {
+              "category": "pill",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.2450122982263565,
+              "tp": 102,
+              "fp": 2,
+              "fn": 39,
+              "tn": 24,
+              "recall": 0.723404255319149,
+              "fpr": 0.07692307692307693,
+              "precision": 0.9807692307692307,
+              "f1": 0.8326530612244898,
+              "balanced_accuracy": 0.823240589198036,
+              "accuracy": 0.7544910179640718,
+              "auroc": 0.9312602291325697,
+              "ap": 0.9865818795873438,
+              "test_ms_per_image": 13.837870059879622
+            },
+            {
+              "category": "pill",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 11.682778358459473,
+              "tp": 55,
+              "fp": 2,
+              "fn": 86,
+              "tn": 24,
+              "recall": 0.3900709219858156,
+              "fpr": 0.07692307692307693,
+              "precision": 0.9649122807017544,
+              "f1": 0.5555555555555556,
+              "balanced_accuracy": 0.6565739225313694,
+              "accuracy": 0.47305389221556887,
+              "auroc": 0.8284233496999455,
+              "ap": 0.9608531543070481,
+              "test_ms_per_image": 0.9617395209585345
+            },
+            {
+              "category": "screw",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.2241944819688797,
+              "tp": 60,
+              "fp": 8,
+              "fn": 59,
+              "tn": 33,
+              "recall": 0.5042016806722689,
+              "fpr": 0.1951219512195122,
+              "precision": 0.8823529411764706,
+              "f1": 0.6417112299465241,
+              "balanced_accuracy": 0.6545398647263784,
+              "accuracy": 0.58125,
+              "auroc": 0.740930518548883,
+              "ap": 0.8822459036697384,
+              "test_ms_per_image": 13.953837499997235
+            },
+            {
+              "category": "screw",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 3.9102942943573,
+              "tp": 9,
+              "fp": 3,
+              "fn": 110,
+              "tn": 38,
+              "recall": 0.07563025210084033,
+              "fpr": 0.07317073170731707,
+              "precision": 0.75,
+              "f1": 0.13740458015267176,
+              "balanced_accuracy": 0.5012297601967616,
+              "accuracy": 0.29375,
+              "auroc": 0.46853863496618164,
+              "ap": 0.7360811446344454,
+              "test_ms_per_image": 1.0777700000005552
+            },
+            {
+              "category": "tile",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.20735283195972443,
+              "tp": 84,
+              "fp": 1,
+              "fn": 0,
+              "tn": 32,
+              "recall": 1.0,
+              "fpr": 0.030303030303030304,
+              "precision": 0.9882352941176471,
+              "f1": 0.9940828402366864,
+              "balanced_accuracy": 0.9848484848484849,
+              "accuracy": 0.9914529914529915,
+              "auroc": 1.0,
+              "ap": 0.9999999999999998,
+              "test_ms_per_image": 13.832667521370224
+            },
+            {
+              "category": "tile",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 3.0297937393188477,
+              "tp": 84,
+              "fp": 4,
+              "fn": 0,
+              "tn": 29,
+              "recall": 1.0,
+              "fpr": 0.12121212121212122,
+              "precision": 0.9545454545454546,
+              "f1": 0.9767441860465116,
+              "balanced_accuracy": 0.9393939393939394,
+              "accuracy": 0.9658119658119658,
+              "auroc": 1.0,
+              "ap": 0.9999999999999998,
+              "test_ms_per_image": 0.8450829059839657
+            },
+            {
+              "category": "toothbrush",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.20233364403247833,
+              "tp": 30,
+              "fp": 3,
+              "fn": 0,
+              "tn": 9,
+              "recall": 1.0,
+              "fpr": 0.25,
+              "precision": 0.9090909090909091,
+              "f1": 0.9523809523809523,
+              "balanced_accuracy": 0.875,
+              "accuracy": 0.9285714285714286,
+              "auroc": 1.0,
+              "ap": 0.9999999999999999,
+              "test_ms_per_image": 13.650190476190412
+            },
+            {
+              "category": "toothbrush",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 7.714918613433838,
+              "tp": 26,
+              "fp": 3,
+              "fn": 4,
+              "tn": 9,
+              "recall": 0.8666666666666667,
+              "fpr": 0.25,
+              "precision": 0.896551724137931,
+              "f1": 0.8813559322033898,
+              "balanced_accuracy": 0.8083333333333333,
+              "accuracy": 0.8333333333333334,
+              "auroc": 0.9166666666666667,
+              "ap": 0.9636460239305954,
+              "test_ms_per_image": 0.9649095238187112
+            },
+            {
+              "category": "transistor",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.2600410282611847,
+              "tp": 27,
+              "fp": 4,
+              "fn": 13,
+              "tn": 56,
+              "recall": 0.675,
+              "fpr": 0.06666666666666667,
+              "precision": 0.8709677419354839,
+              "f1": 0.7605633802816901,
+              "balanced_accuracy": 0.8041666666666667,
+              "accuracy": 0.83,
+              "auroc": 0.9450000000000001,
+              "ap": 0.9094035860963926,
+              "test_ms_per_image": 14.348055999998905
+            },
+            {
+              "category": "transistor",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 10.255516052246094,
+              "tp": 22,
+              "fp": 0,
+              "fn": 18,
+              "tn": 60,
+              "recall": 0.55,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 0.7096774193548387,
+              "balanced_accuracy": 0.775,
+              "accuracy": 0.82,
+              "auroc": 0.9429166666666667,
+              "ap": 0.9323640266993081,
+              "test_ms_per_image": 1.0398979999990843
+            },
+            {
+              "category": "wood",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.3042515516281128,
+              "tp": 58,
+              "fp": 2,
+              "fn": 2,
+              "tn": 17,
+              "recall": 0.9666666666666667,
+              "fpr": 0.10526315789473684,
+              "precision": 0.9666666666666667,
+              "f1": 0.9666666666666667,
+              "balanced_accuracy": 0.930701754385965,
+              "accuracy": 0.9493670886075949,
+              "auroc": 0.987719298245614,
+              "ap": 0.9962923959487756,
+              "test_ms_per_image": 13.917941772151492
+            },
+            {
+              "category": "wood",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 3.5005645751953125,
+              "tp": 56,
+              "fp": 2,
+              "fn": 4,
+              "tn": 17,
+              "recall": 0.9333333333333333,
+              "fpr": 0.10526315789473684,
+              "precision": 0.9655172413793104,
+              "f1": 0.9491525423728814,
+              "balanced_accuracy": 0.9140350877192982,
+              "accuracy": 0.9240506329113924,
+              "auroc": 0.9833333333333334,
+              "ap": 0.9950602788173805,
+              "test_ms_per_image": 1.1363303797512758
+            },
+            {
+              "category": "zipper",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 5,
+                "top_patches": 3
+              },
+              "threshold": 0.12906430661678314,
+              "tp": 118,
+              "fp": 9,
+              "fn": 1,
+              "tn": 23,
+              "recall": 0.9915966386554622,
+              "fpr": 0.28125,
+              "precision": 0.9291338582677166,
+              "f1": 0.959349593495935,
+              "balanced_accuracy": 0.8551733193277311,
+              "accuracy": 0.9337748344370861,
+              "auroc": 0.9813550420168068,
+              "ap": 0.9949509574790663,
+              "test_ms_per_image": 14.12341788078952
+            },
+            {
+              "category": "zipper",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 6.309009552001953,
+              "tp": 116,
+              "fp": 2,
+              "fn": 3,
+              "tn": 30,
+              "recall": 0.9747899159663865,
+              "fpr": 0.0625,
+              "precision": 0.9830508474576272,
+              "f1": 0.9789029535864979,
+              "balanced_accuracy": 0.9561449579831933,
+              "accuracy": 0.9668874172185431,
+              "auroc": 0.9716386554621849,
+              "ap": 0.9908115280382589,
+              "test_ms_per_image": 0.9429291390698917
+            }
+          ]
+        },
+        "locked_holdout": {
+          "summary": [
+            {
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "macro": {
+                "recall": 0.918854017506423,
+                "fpr": 0.15580202533549387,
+                "precision": 0.9431550801686988,
+                "f1": 0.9234470867731334,
+                "balanced_accuracy": 0.8815259960854648,
+                "accuracy": 0.9046396952188734,
+                "auroc": 0.9717683183720355,
+                "ap": 0.9853409280163381
+              },
+              "pooled_counts": {
+                "tp": 570,
+                "fp": 29,
+                "fn": 60,
+                "tn": 207
+              }
+            },
+            {
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "macro": {
+                "recall": 0.7105771757222479,
+                "fpr": 0.09724962945551181,
+                "precision": 0.9576024965242417,
+                "f1": 0.7547112449374221,
+                "balanced_accuracy": 0.806663773133368,
+                "accuracy": 0.7741414132262335,
+                "auroc": 0.8918879436349901,
+                "ap": 0.9466781249028564
+              },
+              "pooled_counts": {
+                "tp": 424,
+                "fp": 16,
+                "fn": 206,
+                "tn": 220
+              }
+            }
+          ],
+          "per_category": [
+            {
+              "category": "bottle",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.0890805721282959,
+              "tp": 32,
+              "fp": 1,
+              "fn": 0,
+              "tn": 9,
+              "recall": 1.0,
+              "fpr": 0.1,
+              "precision": 0.9696969696969697,
+              "f1": 0.9846153846153847,
+              "balanced_accuracy": 0.95,
+              "accuracy": 0.9761904761904762,
+              "auroc": 1.0,
+              "ap": 1.0
+            },
+            {
+              "category": "bottle",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 6.580256938934326,
+              "tp": 32,
+              "fp": 1,
+              "fn": 0,
+              "tn": 9,
+              "recall": 1.0,
+              "fpr": 0.1,
+              "precision": 0.9696969696969697,
+              "f1": 0.9846153846153847,
+              "balanced_accuracy": 0.95,
+              "accuracy": 0.9761904761904762,
+              "auroc": 1.0,
+              "ap": 1.0
+            },
+            {
+              "category": "cable",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.2049754112958908,
+              "tp": 45,
+              "fp": 3,
+              "fn": 1,
+              "tn": 26,
+              "recall": 0.9782608695652174,
+              "fpr": 0.10344827586206896,
+              "precision": 0.9375,
+              "f1": 0.9574468085106383,
+              "balanced_accuracy": 0.9374062968515742,
+              "accuracy": 0.9466666666666667,
+              "auroc": 0.9955022488755622,
+              "ap": 0.9973358001850138
+            },
+            {
+              "category": "cable",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 6.348127365112305,
+              "tp": 8,
+              "fp": 0,
+              "fn": 38,
+              "tn": 29,
+              "recall": 0.17391304347826086,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 0.2962962962962963,
+              "balanced_accuracy": 0.5869565217391304,
+              "accuracy": 0.49333333333333335,
+              "auroc": 0.8298350824587706,
+              "ap": 0.8857452686210169
+            },
+            {
+              "category": "capsule",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.12746377289295197,
+              "tp": 46,
+              "fp": 1,
+              "fn": 8,
+              "tn": 11,
+              "recall": 0.8518518518518519,
+              "fpr": 0.08333333333333333,
+              "precision": 0.9787234042553191,
+              "f1": 0.9108910891089109,
+              "balanced_accuracy": 0.8842592592592593,
+              "accuracy": 0.8636363636363636,
+              "auroc": 0.9768518518518519,
+              "ap": 0.9944200154436426
+            },
+            {
+              "category": "capsule",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 8.321075439453125,
+              "tp": 37,
+              "fp": 0,
+              "fn": 17,
+              "tn": 12,
+              "recall": 0.6851851851851852,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 0.8131868131868132,
+              "balanced_accuracy": 0.8425925925925926,
+              "accuracy": 0.7424242424242424,
+              "auroc": 0.9475308641975309,
+              "ap": 0.9877098123917247
+            },
+            {
+              "category": "carpet",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.10493426024913788,
+              "tp": 45,
+              "fp": 2,
+              "fn": 0,
+              "tn": 12,
+              "recall": 1.0,
+              "fpr": 0.14285714285714285,
+              "precision": 0.9574468085106383,
+              "f1": 0.9782608695652174,
+              "balanced_accuracy": 0.9285714285714286,
+              "accuracy": 0.9661016949152542,
+              "auroc": 1.0,
+              "ap": 1.0
+            },
+            {
+              "category": "carpet",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 4.727092266082764,
+              "tp": 45,
+              "fp": 0,
+              "fn": 0,
+              "tn": 14,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 1.0,
+              "balanced_accuracy": 1.0,
+              "accuracy": 1.0,
+              "auroc": 1.0,
+              "ap": 1.0
+            },
+            {
+              "category": "grid",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.1804989129304886,
+              "tp": 28,
+              "fp": 4,
+              "fn": 0,
+              "tn": 7,
+              "recall": 1.0,
+              "fpr": 0.36363636363636365,
+              "precision": 0.875,
+              "f1": 0.9333333333333333,
+              "balanced_accuracy": 0.8181818181818181,
+              "accuracy": 0.8974358974358975,
+              "auroc": 1.0,
+              "ap": 0.9999999999999999
+            },
+            {
+              "category": "grid",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 2.420099973678589,
+              "tp": 27,
+              "fp": 5,
+              "fn": 1,
+              "tn": 6,
+              "recall": 0.9642857142857143,
+              "fpr": 0.45454545454545453,
+              "precision": 0.84375,
+              "f1": 0.9,
+              "balanced_accuracy": 0.7548701298701299,
+              "accuracy": 0.8461538461538461,
+              "auroc": 0.9772727272727273,
+              "ap": 0.9928571428571428
+            },
+            {
+              "category": "hazelnut",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.30116021633148193,
+              "tp": 35,
+              "fp": 0,
+              "fn": 0,
+              "tn": 20,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 1.0,
+              "balanced_accuracy": 1.0,
+              "accuracy": 1.0,
+              "auroc": 1.0,
+              "ap": 1.0
+            },
+            {
+              "category": "hazelnut",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 12.14922046661377,
+              "tp": 2,
+              "fp": 0,
+              "fn": 33,
+              "tn": 20,
+              "recall": 0.05714285714285714,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 0.10810810810810811,
+              "balanced_accuracy": 0.5285714285714286,
+              "accuracy": 0.4,
+              "auroc": 0.6357142857142857,
+              "ap": 0.761857087415655
+            },
+            {
+              "category": "leather",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.12375154346227646,
+              "tp": 46,
+              "fp": 0,
+              "fn": 0,
+              "tn": 16,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 1.0,
+              "balanced_accuracy": 1.0,
+              "accuracy": 1.0,
+              "auroc": 1.0,
+              "ap": 0.9999999999999999
+            },
+            {
+              "category": "leather",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 5.179717540740967,
+              "tp": 46,
+              "fp": 1,
+              "fn": 0,
+              "tn": 15,
+              "recall": 1.0,
+              "fpr": 0.0625,
+              "precision": 0.9787234042553191,
+              "f1": 0.989247311827957,
+              "balanced_accuracy": 0.96875,
+              "accuracy": 0.9838709677419355,
+              "auroc": 1.0,
+              "ap": 0.9999999999999999
+            },
+            {
+              "category": "metal_nut",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.15457963943481445,
+              "tp": 47,
+              "fp": 2,
+              "fn": 0,
+              "tn": 9,
+              "recall": 1.0,
+              "fpr": 0.18181818181818182,
+              "precision": 0.9591836734693877,
+              "f1": 0.9791666666666666,
+              "balanced_accuracy": 0.9090909090909091,
+              "accuracy": 0.9655172413793104,
+              "auroc": 1.0,
+              "ap": 1.0
+            },
+            {
+              "category": "metal_nut",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 3.935082197189331,
+              "tp": 37,
+              "fp": 0,
+              "fn": 10,
+              "tn": 11,
+              "recall": 0.7872340425531915,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 0.8809523809523809,
+              "balanced_accuracy": 0.8936170212765957,
+              "accuracy": 0.8275862068965517,
+              "auroc": 0.9052224371373306,
+              "ap": 0.9793606204854768
+            },
+            {
+              "category": "pill",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.17336983978748322,
+              "tp": 60,
+              "fp": 1,
+              "fn": 11,
+              "tn": 12,
+              "recall": 0.8450704225352113,
+              "fpr": 0.07692307692307693,
+              "precision": 0.9836065573770492,
+              "f1": 0.9090909090909091,
+              "balanced_accuracy": 0.8840736728060672,
+              "accuracy": 0.8571428571428571,
+              "auroc": 0.9512459371614301,
+              "ap": 0.9909285646778473
+            },
+            {
+              "category": "pill",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 11.682778358459473,
+              "tp": 30,
+              "fp": 1,
+              "fn": 41,
+              "tn": 12,
+              "recall": 0.4225352112676056,
+              "fpr": 0.07692307692307693,
+              "precision": 0.967741935483871,
+              "f1": 0.5882352941176471,
+              "balanced_accuracy": 0.6728060671722643,
+              "accuracy": 0.5,
+              "auroc": 0.8028169014084506,
+              "ap": 0.9528460092773146
+            },
+            {
+              "category": "screw",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.1810029298067093,
+              "tp": 27,
+              "fp": 3,
+              "fn": 32,
+              "tn": 18,
+              "recall": 0.4576271186440678,
+              "fpr": 0.14285714285714285,
+              "precision": 0.9,
+              "f1": 0.6067415730337079,
+              "balanced_accuracy": 0.6573849878934626,
+              "accuracy": 0.5625,
+              "auroc": 0.7433414043583535,
+              "ap": 0.8852811307695514
+            },
+            {
+              "category": "screw",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 3.9102942943573,
+              "tp": 6,
+              "fp": 1,
+              "fn": 53,
+              "tn": 20,
+              "recall": 0.1016949152542373,
+              "fpr": 0.047619047619047616,
+              "precision": 0.8571428571428571,
+              "f1": 0.18181818181818182,
+              "balanced_accuracy": 0.5270379338175948,
+              "accuracy": 0.325,
+              "auroc": 0.5343018563357547,
+              "ap": 0.7580611794321699
+            },
+            {
+              "category": "tile",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.1682170331478119,
+              "tp": 42,
+              "fp": 1,
+              "fn": 0,
+              "tn": 16,
+              "recall": 1.0,
+              "fpr": 0.058823529411764705,
+              "precision": 0.9767441860465116,
+              "f1": 0.9882352941176471,
+              "balanced_accuracy": 0.9705882352941176,
+              "accuracy": 0.9830508474576272,
+              "auroc": 1.0,
+              "ap": 1.0
+            },
+            {
+              "category": "tile",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 3.0297937393188477,
+              "tp": 42,
+              "fp": 1,
+              "fn": 0,
+              "tn": 16,
+              "recall": 1.0,
+              "fpr": 0.058823529411764705,
+              "precision": 0.9767441860465116,
+              "f1": 0.9882352941176471,
+              "balanced_accuracy": 0.9705882352941176,
+              "accuracy": 0.9830508474576272,
+              "auroc": 1.0,
+              "ap": 1.0
+            },
+            {
+              "category": "toothbrush",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.18212392926216125,
+              "tp": 15,
+              "fp": 3,
+              "fn": 0,
+              "tn": 3,
+              "recall": 1.0,
+              "fpr": 0.5,
+              "precision": 0.8333333333333334,
+              "f1": 0.9090909090909091,
+              "balanced_accuracy": 0.75,
+              "accuracy": 0.8571428571428571,
+              "auroc": 1.0,
+              "ap": 1.0
+            },
+            {
+              "category": "toothbrush",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 7.714918613433838,
+              "tp": 14,
+              "fp": 2,
+              "fn": 1,
+              "tn": 4,
+              "recall": 0.9333333333333333,
+              "fpr": 0.3333333333333333,
+              "precision": 0.875,
+              "f1": 0.9032258064516129,
+              "balanced_accuracy": 0.8,
+              "accuracy": 0.8571428571428571,
+              "auroc": 0.8666666666666667,
+              "ap": 0.9438600288600287
+            },
+            {
+              "category": "transistor",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.2265949547290802,
+              "tp": 14,
+              "fp": 1,
+              "fn": 6,
+              "tn": 29,
+              "recall": 0.7,
+              "fpr": 0.03333333333333333,
+              "precision": 0.9333333333333333,
+              "f1": 0.8,
+              "balanced_accuracy": 0.8333333333333333,
+              "accuracy": 0.86,
+              "auroc": 0.9566666666666666,
+              "ap": 0.9266217259530627
+            },
+            {
+              "category": "transistor",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 10.255516052246094,
+              "tp": 14,
+              "fp": 0,
+              "fn": 6,
+              "tn": 30,
+              "recall": 0.7,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 0.8235294117647058,
+              "balanced_accuracy": 0.85,
+              "accuracy": 0.88,
+              "auroc": 0.9783333333333334,
+              "ap": 0.9691270602443877
+            },
+            {
+              "category": "wood",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.2598569393157959,
+              "tp": 29,
+              "fp": 3,
+              "fn": 1,
+              "tn": 7,
+              "recall": 0.9666666666666667,
+              "fpr": 0.3,
+              "precision": 0.90625,
+              "f1": 0.9354838709677419,
+              "balanced_accuracy": 0.8333333333333334,
+              "accuracy": 0.9,
+              "auroc": 0.9633333333333334,
+              "ap": 0.9880969107114308
+            },
+            {
+              "category": "wood",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 3.5005645751953125,
+              "tp": 26,
+              "fp": 2,
+              "fn": 4,
+              "tn": 8,
+              "recall": 0.8666666666666667,
+              "fpr": 0.2,
+              "precision": 0.9285714285714286,
+              "f1": 0.896551724137931,
+              "balanced_accuracy": 0.8333333333333334,
+              "accuracy": 0.85,
+              "auroc": 0.9600000000000001,
+              "ap": 0.987772834013101
+            },
+            {
+              "category": "zipper",
+              "candidate": {
+                "detector": "kNN",
+                "neighbors": 1,
+                "top_patches": 5
+              },
+              "threshold": 0.1018945723772049,
+              "tp": 59,
+              "fp": 4,
+              "fn": 1,
+              "tn": 12,
+              "recall": 0.9833333333333333,
+              "fpr": 0.25,
+              "precision": 0.9365079365079365,
+              "f1": 0.959349593495935,
+              "balanced_accuracy": 0.8666666666666667,
+              "accuracy": 0.9342105263157895,
+              "auroc": 0.9895833333333333,
+              "ap": 0.9974297725045239
+            },
+            {
+              "category": "zipper",
+              "candidate": {
+                "detector": "Gaussian",
+                "variance_floor": 1e-06,
+                "top_patches": 3
+              },
+              "threshold": 6.309009552001953,
+              "tp": 58,
+              "fp": 2,
+              "fn": 2,
+              "tn": 14,
+              "recall": 0.9666666666666667,
+              "fpr": 0.125,
+              "precision": 0.9666666666666667,
+              "f1": 0.9666666666666667,
+              "balanced_accuracy": 0.9208333333333334,
+              "accuracy": 0.9473684210526315,
+              "auroc": 0.9406249999999999,
+              "ap": 0.9809748299448285
+            }
+          ]
+        }
+      }
+    }
+  }
+}

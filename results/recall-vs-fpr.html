@@ -1,0 +1,73 @@
+<section id="resolution-fpr-recall" data-viz-composition>
+  <div class="viz-controls">
+    <label class="form-label">Evaluation split
+      <select class="form-select" data-split disabled>
+        <option value="locked_holdout">Tuned settings · holdout</option>
+        <option value="default_full_benchmark">Default settings · full benchmark</option>
+      </select>
+    </label>
+    <label class="form-label">Maximum FPR <output class="tabular-nums" data-limit-value>5%</output>
+      <input class="form-range" data-limit type="range" min="0" max="18" step="0.5" value="5" disabled>
+    </label>
+  </div>
+  <div data-viz-container></div>
+  <p aria-live="polite" class="tabular-nums" data-choice></p>
+  <script type="application/json" data-viz-chart>
+    {"id":"resolution-fpr-recall","title":"Defect recall vs. false-positive rate","height":350,"description":"Macro averages across 15 categories","columns":["name","fpr","recall"],"rows":[],"spec":{"type":"scatter","x":"fpr","y":"recall","xLabel":"False-positive rate (%)","yLabel":"Defect recall (%)","xDomain":[0,18],"yDomain":[65,100],"valueFormat":{"style":"decimal","maximumFractionDigits":2}}}
+  </script>
+  <script type="application/json" data-measurements>
+    {"default_full_benchmark": [["224 px kNN", 12.905155684162281, 88.09198959280545], ["224 px Gaussian", 10.169444587639934, 71.16710687280568], ["320 px kNN", 9.490727570399784, 89.89247271196989], ["320 px Gaussian", 11.576525080246741, 72.10451035119063], ["448 px kNN", 11.438036431138242, 90.3106720389074], ["448 px Gaussian", 9.698042930106054, 70.16919114145045]], "locked_holdout": [["224 px kNN", 14.452209667726908, 88.61604230176671], ["224 px Gaussian", 12.246507324093532, 71.37148707565618], ["320 px kNN", 12.827631518807989, 92.64991074571377], ["320 px Gaussian", 14.04544531420799, 73.90144379722423], ["448 px kNN", 15.580202533549386, 91.8854017506423], ["448 px Gaussian", 9.724962945551182, 71.05771757222479]]}
+  </script>
+</section>
+<style>
+  #resolution-fpr-recall { display: grid; gap: var(--font-size-base); }
+</style>
+<script type="module">
+  import { mountChart } from "https://persistent.oaistatic.com/plugins/visualize/charts/1.2.3/element.js";
+
+  const root = document.getElementById("resolution-fpr-recall");
+  const base = JSON.parse(root.querySelector("[data-viz-chart]").textContent);
+  const measurements = JSON.parse(root.querySelector("[data-measurements]").textContent);
+  const split = root.querySelector("[data-split]");
+  const limit = root.querySelector("[data-limit]");
+  const output = root.querySelector("[data-limit-value]");
+  const choice = root.querySelector("[data-choice]");
+  const format = new Intl.NumberFormat("en", { maximumFractionDigits: 1 });
+
+  function chartConfig(splitName, maximumFpr) {
+    const rows = measurements[splitName];
+    return {
+      ...base, rows,
+      spec: {
+        ...base.spec,
+        referenceLines: [{ axis: "x", value: maximumFpr, label: "FPR limit" }],
+        annotations: rows.map(([name, fpr], index) => ({
+          kind: "point", id: `configuration-${index}`, at: fpr, field: "recall", label: name,
+        })),
+      },
+    };
+  }
+
+  function showRank(splitName, maximumFpr) {
+    output.textContent = `${format.format(maximumFpr)}%`;
+    const eligible = measurements[splitName].filter(([, fpr]) => fpr <= maximumFpr);
+    eligible.sort((left, right) => right[2] - left[2] || left[1] - right[1]);
+    if (!eligible.length) {
+      choice.textContent = "No tested configuration meets this FPR limit.";
+      return;
+    }
+    const [name, fpr, recall] = eligible[0];
+    choice.textContent = `Highest eligible recall · ${name} · ${format.format(recall)}% recall · ${format.format(fpr)}% FPR`;
+  }
+
+  const chart = mountChart(root.querySelector("[data-viz-container]"), chartConfig(split.value, Number(limit.value)));
+  showRank(split.value, Number(limit.value));
+  split.disabled = limit.disabled = false;
+  function update() {
+    const maximumFpr = Number(limit.value);
+    chart.config = chartConfig(split.value, maximumFpr);
+    showRank(split.value, maximumFpr);
+  }
+  split.addEventListener("change", update);
+  limit.addEventListener("input", update);
+</script>
