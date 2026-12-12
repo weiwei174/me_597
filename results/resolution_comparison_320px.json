@@ -63,7 +63,7 @@
         "balanced_accuracy": 0.8088005501407693
       }
     },
-    "macro_comparison": [
+    "global_comparison": [
       {
         "setting": "CappedPatchKNN",
         "224px": {
@@ -869,7 +869,7 @@
   "locked_configurations_holdout": {
     "source_224px": "results/hyperparameter_sweep.json",
     "split_seed": 42,
-    "macro_comparison": [
+    "global_comparison": [
       {
         "setting": {
           "detector": "kNN",

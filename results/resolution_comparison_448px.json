@@ -44,7 +44,7 @@
                 "neighbors": 5,
                 "top_patches": 3
               },
-              "macro": {
+              "global": {
                 "recall": 0.8809198959280544,
                 "fpr": 0.1290515568416228,
                 "precision": 0.9475561137715208,
@@ -68,7 +68,7 @@
                 "variance_floor": 1e-06,
                 "top_patches": 3
               },
-              "macro": {
+              "global": {
                 "recall": 0.7116710687280567,
                 "fpr": 0.10169444587639934,
                 "precision": 0.9208582661731317,
@@ -758,7 +758,7 @@
                 "neighbors": 1,
                 "top_patches": 5
               },
-              "macro": {
+              "global": {
                 "recall": 0.8861604230176672,
                 "fpr": 0.1445220966772691,
                 "precision": 0.9359689691492473,
@@ -781,7 +781,7 @@
                 "variance_floor": 1e-06,
                 "top_patches": 3
               },
-              "macro": {
+              "global": {
                 "recall": 0.7137148707565618,
                 "fpr": 0.12246507324093532,
                 "precision": 0.9492841109507777,
@@ -1449,7 +1449,7 @@
                 "neighbors": 5,
                 "top_patches": 3
               },
-              "macro": {
+              "global": {
                 "recall": 0.8989247271196988,
                 "fpr": 0.09490727570399785,
                 "precision": 0.9589890977504218,
@@ -1473,7 +1473,7 @@
                 "variance_floor": 1e-06,
                 "top_patches": 3
               },
-              "macro": {
+              "global": {
                 "recall": 0.7210451035119063,
                 "fpr": 0.11576525080246741,
                 "precision": 0.9034066089132888,
@@ -2163,7 +2163,7 @@
                 "neighbors": 1,
                 "top_patches": 5
               },
-              "macro": {
+              "global": {
                 "recall": 0.9264991074571377,
                 "fpr": 0.1282763151880799,
                 "precision": 0.9546882333466561,
@@ -2186,7 +2186,7 @@
                 "variance_floor": 1e-06,
                 "top_patches": 3
               },
-              "macro": {
+              "global": {
                 "recall": 0.7390144379722423,
                 "fpr": 0.1404544531420799,
                 "precision": 0.8693705261023545,
@@ -2854,7 +2854,7 @@
                 "neighbors": 5,
                 "top_patches": 3
               },
-              "macro": {
+              "global": {
                 "recall": 0.903106720389074,
                 "fpr": 0.11438036431138242,
                 "precision": 0.9517078906440575,
@@ -2878,7 +2878,7 @@
                 "variance_floor": 1e-06,
                 "top_patches": 3
               },
-              "macro": {
+              "global": {
                 "recall": 0.7016919114145046,
                 "fpr": 0.09698042930106053,
                 "precision": 0.9335159103059218,
@@ -3568,7 +3568,7 @@
                 "neighbors": 1,
                 "top_patches": 5
               },
-              "macro": {
+              "global": {
                 "recall": 0.918854017506423,
                 "fpr": 0.15580202533549387,
                 "precision": 0.9431550801686988,
@@ -3591,7 +3591,7 @@
                 "variance_floor": 1e-06,
                 "top_patches": 3
               },
-              "macro": {
+              "global": {
                 "recall": 0.7105771757222479,
                 "fpr": 0.09724962945551181,
                 "precision": 0.9576024965242417,
